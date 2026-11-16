@@ -1,7 +1,192 @@
 # Written by npm run scan. Leads are unreviewed: they are not entries and not verified.
 # To review one, set status to reviewed, promoted or dismissed. Promote by writing an entry.
-updated: "2026-11-12T03:48:24Z"
+updated: "2026-11-16T02:43:33Z"
 leads:
+  - id: 8741baeaf2
+    found: "2026-11-16"
+    published: "2026-11-14"
+    title: PBBM SIGNS EXECUTIVE ORDER ON AI GOVERNANCE AND COUNCIL President Ferdinand Marcos Jr. has signed the executive order establishing a national artificial intelligence governance framework to promote the safe, ethical, and equitable developm
+    url: https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVXhkSUNzdkFqaWdFa2pPeXNWLXB1bEZlbzJTTlNiQzZOeEJGZ09mdEw2d1NDMXhpaUtVY2JUYlNldmd0RVZYQWJFWlhPZ2lCZ19DamNfbmpHU3VhRjQxNHRIQnRUVWhMRVBJR0o3RWF4aTl0M2VDRWhLenhOSzc4czBJejZlNXF6cWRhV2VDNXFkZks1U05LUW5rYUNVcTFlTFprOVJzWkVsUEt2TlV4cmZQSlgyb2hzZ3Z2V1ZhZkJDcF9QbkZOQ1VrNkNyWXI3NmRubVkxWU1mak9ibXY0?oc=5
+    outlet: Facebook
+    country: PH
+    language: en
+    source: gn-ph-ai
+    score: 7
+    terms:
+      - artificial intelligence
+      - AI
+      - governance
+      - framework
+    status: new
+  - id: adb3906264
+    found: "2026-11-16"
+    published: "2026-11-06"
+    title: Rektor ISI Yogyakarta Bawa Gagasan Etika Kecerdasan Artifisial ke Forum Perguruan Tinggi Seni ASEAN - Tiongkok
+    url: https://news.google.com/rss/articles/CBMi2AFBVV95cUxNV0Q3LUNKS1hLZzFLMkJ2QXVEdGdRdFVyMlIwMy1mS0otYVFTMTg2SWNCaHkwUDFScjZpR09ZYVhaakR2dWtCVU9kUUhoMENqNEFMUHFOVFNiSl9rb0Vha1g2M2JNMnQzZEVPTlpXdkEybnQ5X3hOdEFud2VjdWx3RmJRRjVDUHZpVlg3UGQxNXVJWEh2TlVDQ05ieTl0TkhicVlqSHZLOXh1d2hBZG8wR2lNdTB3cDFXZEVTZXZTODB2d2t3SHhxWlZiWVBxM2hBNmhnejN6ODY?oc=5
+    outlet: ISI Yogyakarta
+    country: ASEAN
+    language: id
+    source: gn-id-ai-regulation
+    score: 6
+    terms:
+      - kecerdasan artifisial
+      - etika
+      - ASEAN
+    instrument: draft-perpres-ai-ethics
+    status: new
+  - id: 759dab1faa
+    found: "2026-11-16"
+    published: "2026-11-13"
+    title: "ABS-CBN News. . A tech expert urged greater ASEAN action on AI regulation as the region pushes for a digital economy framework. #ABSCBNNews"
+    url: https://news.google.com/rss/articles/CBMi2gFBVV95cUxOLVE1Y0NycFlYSDF0ekVWclJUc1hGZ24yVVQ4M3R2a0tteTNwQ0dWSTM4bnVYMUpoZ3pEaVZGR3JkZUtwSnBlVXpvQ3JvRnNDZnZuaDFSWXJMZ1gwaU1UVUFoS3JBTlJJVXhoRjVwckczbnlzZlMybnc4aF9yYVRlYk1YYm1vY3I2YmxtWWNoeUFUc2pfNFljQzNXZmNkcExaa1ZFblhMMXNIV25EY2pKUjlTa3lJSk1nd0VJcHJBRTZlX2JkdUtsRWFhNnVGMm1xNkFLT05MVGprQQ?oc=5
+    outlet: Facebook
+    country: ASEAN
+    language: en
+    source: gn-asean-ai
+    score: 5
+    terms:
+      - AI
+      - regulation
+      - framework
+      - ASEAN
+    status: new
+  - id: a7cc0b35bb
+    found: "2026-11-16"
+    published: "2026-11-13"
+    title: "A tech expert urged greater ASEAN action on AI regulation as the region pushes for a digital economy framework. #ABSCBNNews"
+    url: https://news.google.com/rss/articles/CBMi1wFBVV95cUxPN0JXeTJqY3VYc0s3cktqX2pjUjd1NGhkQjdoMm8xODBGczBLeF9UZElFTXBycS1jS1p1WGVSZGFzMnZubzZrRmtEM0hjUDQ3bE1Cb0xSQ2dYaXpGQWttZjlJSHB0bl9GOEtlUWxwdEI2YXA3YzcxcnhsUldKblExVFNnQ0NYZEk3VmRjY24tWTdNclc3TlE3NWhQYkx0MnQ5ZWs1R2MwNXZwYV9PUHJQbWpUZU9fcnN3WHdaRTNEc3p5a2ZqekFCTm5kNWdSNTQtenVIVVVpZw?oc=5
+    outlet: Facebook
+    country: ASEAN
+    language: en
+    source: gn-en-indonesia-ai
+    score: 5
+    terms:
+      - AI
+      - regulation
+      - framework
+      - ASEAN
+    status: new
+  - id: d928236744
+    found: "2026-11-16"
+    published: "2026-11-15"
+    title: "EO 131: Philippine AI Governance Framework and Council"
+    url: https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSklUR3NFMU03MVYxYmIycVVXYl9tTzZ5dE5SWUVXWDhZRzd3SUN2NHhqMk96YlpzNDRBbk5xOVhUY2NBTVZ1NlJBQlFENDRKdE9QdW1vLWZPR1F0NWs5ODFfMktBUU5sU29jb0dkaWJJamdUSkZscGxzNjJVazNtRlpIVzcybXFqaWhoWFhzTC1hTE50VUM2bUZZVzdvV1RLRlY3ZUlnUkU3bEVCeG5CVUhGdFBXaVBEeHVrcUk3V0U?oc=5
+    outlet: Aureada CPA Law Firm
+    country: PH
+    language: en
+    source: gn-ph-ai
+    score: 5
+    terms:
+      - AI
+      - law
+      - governance
+      - framework
+    status: new
+  - id: 083be246e3
+    found: "2026-11-16"
+    published: "2026-11-15"
+    title: Marcos creates national AI council, adopts governance framework
+    url: https://news.google.com/rss/articles/CBMitwFBVV95cUxNOVNWbmpIV3dUVkNKYW9GQXZPZkVmRUd6SXVscWtnTlhuNzNGTEVrblgzOHNRSk90UmRPTUFVTUQ4U0NacDJKdXJwUlZoSC13RGo0VElGVzFpM0FvTVFDRml6N0NhRnZNaGJzeGFxNDZ6VjhCZE1oS3NGSzhxaWJtX3pKYUJmRWFPcVBwcndocEN6U2ZoN2gtSFZDRXJ3N1ZDeGN6WGZyRXFjUk5zTEV3S1I0dlBGVjTSAb4BQVVfeXFMT2VKWlhKcko2WDI3MFZoMV9sQVhzTERpT0RLMkZLRWtkYTAxemdpRWxmZVJTd21MTVFpenhPQmJhSVVtQTVsV0NCUG0zc1JnZndybWp5eGFqaDQ2bk9VMnJGck5vZjY0RVNOc0h4N09rZmMwaFBxVUM5VkM0a2g4cUg4a184WmFveGRMN2had3RNNUVCOUlORU5rOU9Fal8ybnBfblhzdXd5Rm5Ed2J0czRyel9zTXp6WW5YWnF5QQ?oc=5
+    outlet: Philstar.com
+    country: PH
+    language: en
+    source: gn-asean-ai
+    score: 4
+    terms:
+      - AI
+      - governance
+      - framework
+    status: new
+  - id: 0847d0bb18
+    found: "2026-11-16"
+    published: "2026-11-14"
+    title: Marcos signs EO adopting AI governance framework, creating nat’l council
+    url: https://news.google.com/rss/articles/CBMirAFBVV95cUxQTTlraENkRUhsWnpBU2lXOUlJUllWejhCMU5RZHd0YVR5Y1hIT1pVQ09XVFhJYzExaE1xWEs5VERROHRwQU1yR0kzX2k1N0psOTB5cXphV3Z4aW43X251UFU3RFhfZXdlVWtvZ3o0MjNXNDdSNnlIZlVEdGxPd3R0TGM1aEk0MnFjR3lyMlNvYjJDVG1oU0R1eXRVLXJBSlZLaXE1Q3lYTlRCZmF50gGyAUFVX3lxTE42b19OdVg1WXdWVGRjZDVkbWlBdzhZdWZFUTZ2ZXpZNE11blpqOFB4WUNvMnI4X3B3b096YnM2SzFpd3NRQmdsdEpCTzIwYWMtTkdHWVZnZU9VeVAyTmdJVDVVdzRwVFNPTEkxN3ljRFZCWjItOE9DUWlJY0prU1hKSWw0U0hBZTY5TWVFelUwT2JrSlBoYWlqdEduRC13UHM3Y3d2VDB2WGViNUpCSkZwU2c?oc=5
+    outlet: Inquirer.net
+    country: PH
+    language: en
+    source: gn-asean-ai
+    score: 4
+    terms:
+      - AI
+      - governance
+      - framework
+    status: new
+  - id: 286dc772d1
+    found: "2026-11-16"
+    published: "2026-11-12"
+    title: Kepatuhan UU PDP Jadi Pekerjaan Besar Perusahaan, Tata Kelola Data Harus Dibenahi
+    url: https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdDR6ckNuUzBnb2ZhUEYyeGdBN2t0dUJucXdRdGZuVmIwQ1VjeFVQVWlfRnRzRUFxVkItY2FKejY2aGVPZ2FzT3BkVDVhWHJmY1l2M0l4OHBWYVFYdWFzZGx3NDhuYkN4Zy11eEdjUXZ6a2g0YjZNTXJUaloxMFdJblFxRlF6YlpWWjN2X2RGbzlPcHhYeEVucGlSWmZDUFhDSElSRkxQaVlaaU96UUh4WkdxbmFycnN0TXJUeGFQcGxhdC05NUVBMnBZM3JOTnIx?oc=5
+    outlet: Hukumonline
+    country: ID
+    language: id
+    source: gn-id-pdp
+    score: 4
+    terms:
+      - tata kelola
+      - UU PDP
+    instrument: uu-pdp-27-2022
+    status: new
+  - id: b8eeb4cb18
+    found: "2026-11-16"
+    published: "2026-11-15"
+    title: Marcos signs EO for AI Governance Framework
+    url: https://news.google.com/rss/articles/CBMikAFBVV95cUxOb094cWRfMUM1ei14cmpOSkttSmtUcEMtdjNsblpjeEhtUzkxcU9oR21RMi1LclR5SDlRR1NFTC1yQ1V5MzZHaGdPSzltNXM0emlCdzdZRi1LZkV3dDZ1ZWVKbUU4WGszUGlXRDhxdjZwRW1zOXREMmI0SkZzbzZzRUpzTlE1R3c3RmdmdWo4TkXSAZABQVVfeXFMTm9PeHFkXzFDNXoteHJqTkpLbUprVHBDLXYzbG5aY3hIbVM5MXFPaEdtUTItS3JUeUg5UUdTRUwtckNVeTM2R2hnT0s5bTVzNHppQnc3WUYtS2ZFd3Q2dWVlSm1FOFhrM1BpV0Q4cXY2cEVtczl0RDJiNEpGc282c0VKc05RNUd3N0ZnZnVqOE5F?oc=5
+    outlet: SunStar Publishing Inc.
+    country: PH
+    language: en
+    source: gn-ph-ai
+    score: 4
+    terms:
+      - AI
+      - governance
+      - framework
+    status: new
+  - id: cfd610356b
+    found: "2026-11-16"
+    published: "2026-11-16"
+    title: Marcos Signs Executive Order 131 Establishing National AI Council, Governance Framework
+    url: https://news.google.com/rss/articles/CBMiVEFVX3lxTFBpRjdkSF8zQXJqUjI4eDZKeS1pUjJzLUVWZkVBZmlHYm4taDBVam9rQUNwdXkyMGxEWF9nZXVEOW5yVzRranFIXzJkNnRvaXIzUDZBUA?oc=5
+    outlet: BitPinas
+    country: PH
+    language: en
+    source: gn-ph-ai
+    score: 4
+    terms:
+      - AI
+      - governance
+      - framework
+    status: new
+  - id: f2fd854dce
+    found: "2026-11-16"
+    published: "2026-11-10"
+    title: "AI regulation: The EU - US sovereignty contest"
+    url: https://news.google.com/rss/articles/CBMiqwFBVV95cUxNM3BPbUJCSHRNNm00WXgzNC1KMUpmcmQtNVZDNXRfXzdYcWJaSDktYm10Z1Q4ZVh5c1lObHpPTHl2bl9TbnM2SzA1WTdmN09vY0ljLWN2eVJNZW9qaXV0ckxwLTFfUFVEalhfTERMM3g1RENhQmxPeXVhcHhqUmFrOWxVMW5rWXNKclVxcGpadWZwSllqZEJCR2x0NzVfcVZTeXlKamVOdzU3LUE?oc=5
+    outlet: Kennedys Law LLP
+    country: SG
+    language: en
+    source: gn-sg-ai
+    score: 4
+    terms:
+      - AI
+      - regulation
+      - law
+    status: new
+  - id: fdcc68f04d
+    found: "2026-11-16"
+    published: "2026-11-13"
+    title: "Malaysia AI Regulation: Government Weighs New Law to Monitor Data Centers and Advanced Chips"
+    url: https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTEZtY2t0blVsb0pncVNtM0NwbFhTTG1hUVBUOXN1cEFkWjluNXlQR01OZEV5dWFBMG1tMmhZSmkwVE9qTDJubzR3Mjl6Rk5ScUFWbDhrS29rTnVBQzZPUW1IR2tHZ3VfLUtHWEoxdFZjVFJSejVZd0x3WnVnUnhKYXh0dVRQTmFsYlI3aDRPUm9KWGhqRE81X3dJczVONWo3UHlfbEJJbHNZUUd5bUNJLVp6SXFYTEMyRTB6RmRqSE5PQ1A5WWN3Wg?oc=5
+    outlet: Batam News Asia
+    country: MY
+    language: en
+    source: gn-en-indonesia-ai
+    score: 4
+    terms:
+      - AI
+      - regulation
+      - law
+    status: new
   - id: 2e04db431c
     found: "2026-11-12"
     published: "2026-11-10"
