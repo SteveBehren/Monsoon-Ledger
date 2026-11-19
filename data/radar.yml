@@ -1,7 +1,288 @@
 # Written by npm run scan. Leads are unreviewed: they are not entries and not verified.
 # To review one, set status to reviewed, promoted or dismissed. Promote by writing an entry.
-updated: "2026-11-16T02:43:33Z"
+updated: "2026-11-19T04:11:28Z"
 leads:
+  - id: bf0fc0a3b4
+    found: "2026-11-19"
+    published: "2026-11-17"
+    title: Belum Ada Regulasi AI, Komisi I DPR Usul RUU Kecerdasan Artifisial Masuk Prolegnas Prioritas 2027 - kumparan.com
+    url: https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUkRfN2FzN2RablgyeU9pWXJaUENFZTM0UmVxX3p1bmE4M3cxWjdXUVNZc3RCRXZ6c1VjUHF6bDlpSS1oTUhQWjVkdVJOYV9wM1ItUmota2FsRENMd3hBVWdWajVoTXVINDVKYUxVNHl3MnJ3QXpSaFlzMnBFSnAyV0JiSXNXcEJDVnpudVdVcExQbG9ReE1EdmFkbS1zTThNMl9IUkU1VUpPYzVXck8wZHVTT19ickpsWVV2MGJBdm8yNEhJQ1NNdDJxdXJyR3U0YU5tMHRGM3Fyd9IB4gFBVV95cUxQci1hWG5CODFKUEIyMXhoUzVvdTlrVmF2UUk4TkZnc0VGZkRodHloSEFLUk5iTWhHcUtwR3NZVi1MendONVE1NEJ3QzZoNmJ4RnBhaGs5RTZ1QklWTFJPdlpsY1hfUlZhekloVDhZRS1xZFZRWk9TZUNmZ1dJeDIxUldGUDl6WnotOTVYZXdSbWFOcVlybE8tc3N1Y1FRZEpBdlZ6Z1BVN2ZmdDZoWV91SmxXVFh0OG5aYzUxNHdRVGY5UTBNSjZIOUF2MUJtV0NwRVhrOUFvYzR4Yk5aeUNmU2JB?oc=5
+    outlet: kumparan
+    country: ID
+    language: id
+    source: gn-id-ai-regulation
+    score: 7
+    terms:
+      - kecerdasan artifisial
+      - AI
+      - regulasi
+      - DPR
+    status: new
+  - id: cc94a5ccdb
+    found: "2026-11-19"
+    published: "2026-11-18"
+    title: ASEAN banks push common Artificial Intelligence governance framework
+    url: https://news.google.com/rss/articles/CBMipAFBVV95cUxQVzRINGhTN3BHcWZBblV2OG5QUnJhdkpEaWdrM21vdWdnM0stOEEtUGtXQlZPelA0VzJoNERSb2N0OGQ0MFFONG1UdXlqZ2loUzZMbG5mc3lEV00wVG5yX1hrc2hBLXM0cm5vSThKcVRSRUhzT25SZ3hOMklUQk42aDcyMklLc0IxdktDanJZam14cDBVZjJmZkZjMUdNQU96VzJTWg?oc=5
+    outlet: Daily Tribune
+    country: ASEAN
+    language: en
+    source: gn-asean-ai
+    score: 7
+    terms:
+      - artificial intelligence
+      - governance
+      - framework
+      - ASEAN
+    status: new
+  - id: 563321e680
+    found: "2026-11-19"
+    published: "2026-11-18"
+    title: Asean banks advance shared AI governance framework for cross-border adoption
+    url: https://news.google.com/rss/articles/CBMikwFBVV95cUxQWHVYVWtiVnhlbTl4NnFtZHN1YTRTOWJrcmU3QkNJem1lRXFoSGgxajk5b01Mc3p0VUZ1SEQ2Nk5xZEZydzNBcDR3QllPb1FLQWJFY3FReVUwLW1oMFYtUkRBRGxoT2tsZzNldFFIYzNqYngzTWFYS3YxN00tZE04dl9tTzRid0ZnY0ZwZHcyUWhfS0E?oc=5
+    outlet: Traders Union
+    country: ASEAN
+    language: en
+    source: gn-asean-ai
+    score: 5
+    terms:
+      - AI
+      - governance
+      - framework
+      - ASEAN
+    status: new
+  - id: b51fb1e75e
+    found: "2026-11-19"
+    published: "2026-11-17"
+    title: Komisi I DPR Usul RUU Kecerdasan Artifisial (AI) Masuk Prolegnas 2027, Baleg Syaratkan Naskah Akademik
+    url: https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVlQ0ZnREWVR6LTZseUl1R2s1WUt1eXotWThqWVhGZnY0SERHalhzaExXeGxZUVowTG1oeG5Uc1FBd2dKVnlBaWhJWlVzYTA4RWg1aTR5c2FfelVDVUJwX3Z0MkNBaEtCS3dqaGxIcENORFpYTWl2RkdZeXphQ013RFNJZlA1VzRwZ196UTdxcDlvQ20zM1J5eWNubzlMSTB2VG4xNUVySGkzUXhuWXd0cktoclFGeUhjemFxUDBKWGw5azJYQXFDR3B3LVAwRThCODAtTDAtVWVVSjJJVjQyaA?oc=5
+    outlet: MataMata.com
+    country: ID
+    language: id
+    source: gn-id-ai-regulation
+    score: 5
+    terms:
+      - kecerdasan artifisial
+      - AI
+      - DPR
+    status: new
+  - id: ebc9cd268d
+    found: "2026-11-19"
+    published: "2026-11-18"
+    title: ASEAN banks eye shared AI governance framework
+    url: https://news.google.com/rss/articles/CBMiqgFBVV95cUxONjV2VnowUmlJRlAwZ2QxaS1GQ2NMVnU4OGJnYkdOQW5ZSFBVNDlKTzZLU2o2NnhhX3ZlRndROW9vVzBaQ3ZvRlc1OTlBNVo4YUNzN2dkbUEwekJQbEhCUU5jQUlXWERhUTFKZjcwX3FVUEc0dmdFSFBHaVc0LWRGQzJ4V25zUEVoLXpPSkxXVi1FMmxlc3daQnBBVFluanZxYnJidm5zaTJkUQ?oc=5
+    outlet: BusinessWorld Online
+    country: ASEAN
+    language: en
+    source: gn-asean-ai
+    score: 5
+    terms:
+      - AI
+      - governance
+      - framework
+      - ASEAN
+    status: new
+  - id: f9e8a85ce3
+    found: "2026-11-19"
+    published: "2026-11-18"
+    title: ASEAN banks map regional AI governance framework
+    url: https://news.google.com/rss/articles/CBMiigFBVV95cUxQMXRRS1hRc0h5ajVGbUxlc181UUNDTTJrMFI0b3dPRTE4NV9lQzNST3NUTXpKb2NiakhuNVZRVFZpTC1mSDNFS3FGUFhuRVN6OGV1MnBYX3h2YVp4SVk4VzItMVdLMlZlekp6N3lIT0szZmZXYzBuTHVKTzJmVXdaSlM3eF9xWHY3QVE?oc=5
+    outlet: Daily Tribune
+    country: ASEAN
+    language: en
+    source: gn-en-indonesia-ai
+    score: 5
+    terms:
+      - AI
+      - governance
+      - framework
+      - ASEAN
+    status: new
+  - id: 061b4bbff0
+    found: "2026-11-19"
+    published: "2026-11-17"
+    title: Philippines Creates National AI Council, Adopts AI Governance Framework
+    url: https://news.google.com/rss/articles/CBMigAFBVV95cUxNTW5qcUNsQTNLWDBSdlBqZEMyZ2d3YmpvYjBUblBEa3NEWnZkLUt4YnZYX1pLMVpkVDMxVUg4Z2tQbEVPOGpmWWdmcWdsMXdjVEV0aDlJYVpjSzd5UjVmNV9ES3NZRUNfVDMwbnNPMEw3U2dJTHZ3RnhLNXpYUkQ4bQ?oc=5
+    outlet: Fintech News Philippines
+    country: PH
+    language: en
+    source: gn-en-indonesia-ai
+    score: 4
+    terms:
+      - AI
+      - governance
+      - framework
+    status: new
+  - id: 0f123dae72
+    found: "2026-11-19"
+    published: "2026-11-18"
+    title: House Speaker Faustino “Bojie” Dy III opened the 47th General Assembly of the ASEAN Inter-Parliamentary Assembly and called on member parliaments to move forward together on the use of artificial intelligence, on consumer protection, and on other matter
+    url: https://news.google.com/rss/articles/CBMi1wFBVV95cUxQU2lEREJ1SXJlLXFoTFpZRG82OFpxVHRUdDJiUDVYaDlLc0xyOUg3ZnZNNWpSQ3F2S0E4Z05vQ0dBZWMwbHAxclJkODhBMmp3SEd5ODB1bXhzdGNPa3V2Q2s4N2gtQWozUVV3V0JpUzZ0dTdmcTdZQ3pBMXhsN2Q1U0J1OERMSVc0a0tjQXp2MTlOTVpFVTY0aHJLRUpEM1VRUWRYUDZvdHV1TnU1V0pNUkZ1cFE3X0tGb2tpUWl6d0ppU0Z5dXV1bjltZDRJdE90NTlLVTJtTQ?oc=5
+    outlet: Facebook
+    country: ASEAN
+    language: en
+    source: gn-asean-ai
+    score: 4
+    terms:
+      - artificial intelligence
+      - ASEAN
+    status: new
+  - id: 40e274ec11
+    found: "2026-11-19"
+    published: "2026-11-16"
+    title: Malaysia calls for stronger Asean-China cooperation on AI governance, regulatory guardrails
+    url: https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRnVaaFNjb1diT1RpaU5HeEFpRTFyaDlWLTIxaVNobmhEMFN4Z3BJS1ZYeWVwVjlObFl6cnU5d0I3Vzl3WVZTTXV6ZXpjS2hreC1fQjhUVVQ4amtCNWpJdy1LVXZVVmU1QmdJdDdHWUQwLUdBUjV5Z242ZkRUVkFDLWl1QmlCeWZkTG1fXy1IdlFUUmM0SGdZMF9LcWVyX25aMDN2dnh6RTdpNGxrUWRFMXQwOUt4VnlHcW5ZeFJ3cWVqYTZIWXJNYnFyZWFtTDBBZnhySzV4UQ?oc=5
+    outlet: The Star
+    country: ID
+    language: en
+    source: gn-en-indonesia-ai
+    score: 4
+    terms:
+      - AI
+      - governance
+      - ASEAN
+    status: new
+  - id: 52f661668b
+    found: "2026-11-19"
+    published: "2026-11-18"
+    title: ASEAN Banks Unite for AI Governance and Cybersecurity Advancements
+    url: https://news.google.com/rss/articles/CBMiiAFBVV95cUxPV3gzUHdrUF9aRVNrZ1NRRENpaDFuLVNBMXdLM0QtbnVQaG5wa3N4d3hmVlJkSzROVGYyRWt2T3I5Q2NRZk5GNmdNcTV6MjU1YjJzNnVaZ29KUnpmLUlxekdSd3REeHhWNkZsOERMQVZzQ2gwb0JEX2RKd3FrdklhQUZ5XzduampV?oc=5
+    outlet: Daily Tribune
+    country: ASEAN
+    language: en
+    source: gn-asean-ai
+    score: 4
+    terms:
+      - AI
+      - governance
+      - ASEAN
+    status: new
+  - id: 703d3a4a48
+    found: "2026-11-19"
+    published: "2026-11-18"
+    title: AI Governance Bill To Supplement Existing Sectoral Laws -- Ministry of Digital
+    url: https://news.google.com/rss/articles/CBMiVEFVX3lxTE15UWJRQ1ZEWjRtVG5xNk5RUDJ1QjVUbE5vbkJKY2s4V0NtTWtYQWdHaHFSbkJCa0VvdE1Pb21hLVJsNHdfN2xscWpZRnNiWXlhNlhyQg?oc=5
+    outlet: BernamaBiz
+    country: MY
+    language: en
+    source: gn-my-ai
+    score: 4
+    terms:
+      - AI
+      - bill
+      - governance
+    status: new
+  - id: 93d94e066c
+    found: "2026-11-19"
+    published: "2026-11-17"
+    title: DPR Mau RUU Kecerdasan Artifisial Masuk Prolegnas
+    url: https://news.google.com/rss/articles/CBMijwFBVV95cUxOeGVsLVM3eHdWX1QzLWMtNjBkTmpWdF90cFJncFBZQ1VFYmdHd25JVUprbVVVeUtXSWdUdElSRTR0NXYxRE0yZVRLa2p2VFdobXUtX0dDc0JWYUt5VVhUdW9kVUVrRzBhYXFQOEZRa1dqdVFSVExqZVVEcnZiMlN5c2xxYll5TTdTMUxHWGc3TQ?oc=5
+    outlet: NTVNews.id
+    country: ID
+    language: id
+    source: gn-id-ai-regulation
+    score: 4
+    terms:
+      - kecerdasan artifisial
+      - DPR
+    status: new
+  - id: 94c5766ba6
+    found: "2026-11-19"
+    published: "2026-11-17"
+    title: Komisi I DPR Usul RUU Kecerdasan Artifisial Masuk Prolegnas Prioritas 2027
+    url: https://news.google.com/rss/articles/CBMitgFBVV95cUxNWVdQcTNTRjhNOXF3TjJmOGJvRkxtd1NXNTJZUV9DTFRFeEx6UWhobmpOQUJId1JDbEhZRlBQSHAzeTVvOFNUQ0NQeWNyMEE2d2ZiVlFJSVJ2RWxDRXdoY3d0bXJNSlpsMzB2b0JkT1JySGJHNHEwUDlEQU0xQ01UZ1hUOWE1dDlyelN4a0pOeEprNHYyQTlhMEpaaDBwYWpnMjdKX0N6QWpXRmJiN0hSRDU5aVZfdw?oc=5
+    outlet: Berita Nasional - Media Pencerah Bangsa
+    country: ID
+    language: id
+    source: gn-id-ai-regulation
+    score: 4
+    terms:
+      - kecerdasan artifisial
+      - DPR
+    status: new
+  - id: 994cc226d6
+    found: "2026-11-19"
+    published: "2026-11-17"
+    title: Komisi I DPR Usul RUU Kecerdasan Artifisial Masuk Prolegnas 2027
+    url: https://news.google.com/rss/articles/CBMijwFBVV95cUxPSjJZQ29hM1ZmR2ZsSzQ0c2xnSV9HNHRleXVNVkluRUlXOWZ2UWJ3ZjRVODdJUmZpRWR4Vlk2Q1NWWlFfNUN6OXVmQzBkRmMtUERiTkVyS2NXUTJhZ012ZkJpVlNQdkpDcXVVQ0FlLTdHY25QaEhhZDBrOE5wU0hVUWRqTnVsMmFZWGlOdF9xQQ?oc=5
+    outlet: Tirto.id
+    country: ID
+    language: id
+    source: gn-id-ai-regulation
+    score: 4
+    terms:
+      - kecerdasan artifisial
+      - DPR
+    status: new
+  - id: 9a77943b22
+    found: "2026-11-19"
+    published: "2026-11-18"
+    title: "'Artificial intelligence is advancing faster than many of our laws can keep pace with. No single parliament can manage these challenges alone,' House Speaker Bojie Dy tells ASEAN parliamentarians"
+    url: https://news.google.com/rss/articles/CBMi2wFBVV95cUxPY04xVk1sRVUxQmxSNlpDcFpyVUNjei1jQTZBZjNBaG1NNmpXOE9zNk1hMldzRTVZcVl4LWNDQXQwSFhuc1RjRnhXRWdWYnp0b2xxdWhDNHJheGtTRDFTbHRvT1BIZjhZclJNeDlRc1Nra3dXMV9PbzI3R256WFVmWlBacFQ4c20zZTdIM2N6MXpCamltOXpaOTF6NExla3dxaE91YUcwekpXNndMRjBMRE9XVnVVRTB3cGQ1WE5wM0N2VUp2WjA4Sm02U080U1E5cDRBbFRLOGI4TVU?oc=5
+    outlet: Facebook
+    country: ASEAN
+    language: en
+    source: gn-asean-ai
+    score: 4
+    terms:
+      - artificial intelligence
+      - ASEAN
+    status: new
+  - id: b83182b49e
+    found: "2026-11-19"
+    published: "2026-11-17"
+    title: Komisi I DPR Usulkan RUU Kecerdasan Artifisial ke Prolegnas
+    url: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02aHRWZGFZRU14MVNqTnlXQ3BUcnNUel8zME00OHVJTEc2eUdaWEVFdS1IUmhtQ3hXSWZyb0w4ajVTYm5HZ1FpN1l5d3JWNWd2ZW1Iek96WEhzNzhPYWlmcC12YW1hRFE?oc=5
+    outlet: bsinews.id
+    country: ID
+    language: id
+    source: gn-id-ai-regulation
+    score: 4
+    terms:
+      - kecerdasan artifisial
+      - DPR
+    status: new
+  - id: c48bfe3ec9
+    found: "2026-11-19"
+    published: "2026-11-17"
+    title: DPR Usulkan RUU Kecerdasan Artifisial Masuk Prolegnas
+    url: https://news.google.com/rss/articles/CBMinAFBVV95cUxPY0FpWlBSWWdOR3J4LVdkalhSam1Yakl2bjM0MEEzNzBSRTBMVEJKZ0dzLWIyNU5XWGNJTF9KVy1aTlREMFJGRENsemVNWGVRekxFSTl4d1Bpa29qdjNXbktETE1wRnl6VHF6cG4xMnp2ZVBjSktQcDVxNnc3U2NYS0NNOFJIUThLWU4wd0ZEQ3FWY0liRlFCYjFXMmfSAZQBQVVfeXFMT2VjZVRjZ3Nka3ZERUtOSENSQ1l3QnhKMldHWEE5S0MtYnRIYXBIOFNWRTVtVTQxeHlKUTNTU2x0X0Q5N3Q4SVZrTzd1eDNYVndBYkxwMmFhQ3VyMEhnaEswNTNJcWxvWFZmNnp1NDNWMWY4bkd6anNtVmxoT1JQSGIyR25mTzdUNFIwQ01sTEY5dXE3dw?oc=5
+    outlet: Liputan6.com
+    country: ID
+    language: id
+    source: gn-id-ai-regulation
+    score: 4
+    terms:
+      - kecerdasan artifisial
+      - DPR
+    status: new
+  - id: dae66271c3
+    found: "2026-11-19"
+    published: "2026-11-17"
+    title: Komisi I DPR Usulkan RUU Kecerdasan Artifisial Masuk Prolegnas 2027
+    url: https://news.google.com/rss/articles/CBMisgFBVV95cUxQQ2RFcTFBSU9RMkQyLXlRaWRtVFYwaEUwTTA2aFJoZXBNNVpQS3lqbGhHYmd4N2xNOEQwSXRYTkZxWVp3dXNZMHd6MjNUZDNUV2MtMUpoQmVSc0FhVDkwalpwVklpN3lhV1VIUU1IQ3BWRk1xQ1JxSjAtMEg4VUh3Ni1NNmlDVnZlUnlNYkx2QmJkQ01WUmtGWWZsSHUzWUl0Tk41V1NLb3hlSW1JbkZIdnhR?oc=5
+    outlet: Merdeka
+    country: ID
+    language: id
+    source: gn-id-ai-regulation
+    score: 4
+    terms:
+      - kecerdasan artifisial
+      - DPR
+    status: new
+  - id: e3b3b27e14
+    found: "2026-11-19"
+    published: "2026-11-17"
+    title: Komisi I DPR Usulkan RUU Kecerdasan Artifisial Masuk Prolegnas Jangka Menengah
+    url: https://news.google.com/rss/articles/CBMimAFBVV95cUxPaGE4UlJIOEhlSE1ReFFkWWJRRlJyci1EdTFCQ3dIWHJqYk5wb01sRTlSRzNJMThNUEFrekEyd3lJN05KbEhaam9kd3J0YndjdVRjVVFLVXJfcXZCbXRHd05TUjFlQU9YbnNvalBMRUpzM1p3dmV2bGlfSU1NNUNBX1IzTTlNVWhXWHU5dENoWGU0b1JmN1Z1bw?oc=5
+    outlet: gadget.qoo10.co.id
+    country: ID
+    language: id
+    source: gn-id-ai-regulation
+    score: 4
+    terms:
+      - kecerdasan artifisial
+      - DPR
+    status: new
   - id: 8741baeaf2
     found: "2026-11-16"
     published: "2026-11-14"
