@@ -1,7 +1,156 @@
 # Written by npm run scan. Leads are unreviewed: they are not entries and not verified.
 # To review one, set status to reviewed, promoted or dismissed. Promote by writing an entry.
-updated: "2026-11-19T04:11:28Z"
+updated: "2026-11-23T03:43:31Z"
 leads:
+  - id: 9c79f012d5
+    found: "2026-11-23"
+    published: "2026-11-19"
+    title: Pemerintah Siapkan Pagar Regulasi AI, Wamenkomdigi Soroti Risiko Penggunaan Teknologi - https://jambiindependent.disway.id/
+    url: https://news.google.com/rss/articles/CBMiygFBVV95cUxQTnQ1S20wN2RHQ3IwdjE5NmtyTURibXE2RDdnYk9sRGtqbmdUeWhKR2dlekl1V1NFVmI4UU5uZHczOXVqckxxN1ZNdFhUZUlHbFFHTlhtUDlMTlVhUnRwVndqbncySmRXb3NwMGVKMEpERThGOUs1TWJVZkF2Q2FqZGlaYmdyb0N5WkRnNmxNMlBQcGVNVnRTUTFMcUpTMzNYNFFJdkowM2g1M0xQRkxBdzItQjhQeEZ5Y1BYMlptYmExcEs2ak81OFBB0gHKAUFVX3lxTFBOdDVLbTA3ZEdDcjB2MTk2a3JNRGJtcTZEN2diT2xEa2puZ1R5aEpHZ2V6SXVXU0VWYjhRTm5kdzM5dWpyTHE3Vk10WFRlSUdsUUdOWG1QOUxOVWFSdHBWd2pudzJKZFdvc3AwZUowSkRFOEY5SzVNYlVmQXZDYWpkaVpiZ3JvQ3laRGc2bE0yUFBwZU1WdFNRMUxxSlMzM1g0UUl2SjAzaDUzTFBGTEF3Mi1COFB4RnljUFgyWm1iYTFwSzZqTzU4UEE?oc=5
+    outlet: Jambi Independent
+    country: ID
+    language: id
+    source: gn-id-perpres-ai
+    score: 7
+    terms:
+      - AI
+      - regulasi
+      - komdigi
+      - menkomdigi
+    status: new
+  - id: 5c42ff1a46
+    found: "2026-11-23"
+    published: "2026-11-20"
+    title: AI governance in Asia must move beyond regulation to build institutions and regional capability
+    url: https://news.google.com/rss/articles/CBMi1wFBVV95cUxObnkwTERDcktBOERHYUZYeVJRdUJtTkVuankzVDRjXzUxcHBhMGdoZXp2aGtjOUhUcXg3NUdrS0FzYkxEbEtvN1YwU0VzZ2xqY3cyRmlJQXp2M2hDREwyTlpOWjZjUWNRb1pkYTJHTXBWaUk4c1phbVlXcEtodWFXUkJwMmRRcUZuV2JVNGRGY3lUSThvM2FqczZRRWp5bjJDX0tBQ0lYWHFEcnNjWHRHQ1JVeEpzVFZCZ3U0YlVwYjZ1b2gwSFBBSVo4bVJhby1WNzMwS1hkSQ?oc=5
+    outlet: Eco-Business
+    country: ID
+    language: en
+    source: gn-en-indonesia-ai
+    score: 5
+    terms:
+      - AI
+      - regulation
+      - governance
+    status: new
+  - id: 04d1b81e67
+    found: "2026-11-23"
+    published: "2026-11-20"
+    title: Philippines adopts AI governance framework, sets up council to drive investment and oversight
+    url: https://news.google.com/rss/articles/CBMinwFBVV95cUxOaHk1M3ZCMlFBRFB5ZnpFSEhGTFc3NTItdkZiWkJhQmhBYVFWNHl6bUE5cmg4YkNfdERKNm5Yb0o1TnJzY2lGYjM2S3NwQUxEbmd3N2ROeXV2NGFlRTJfWURhUU1TclhyeFZReTNRZ3JqdEJiaWFEWkE5eEw5bHctVUM3LWlubF9kcEU1NFVjdElOWWY3RFZPd0lTczdaUkU?oc=5
+    outlet: Traders Union
+    country: PH
+    language: en
+    source: gn-ph-ai
+    score: 4
+    terms:
+      - AI
+      - governance
+      - framework
+    status: new
+  - id: 3e1801ba34
+    found: "2026-11-23"
+    published: "2026-11-22"
+    title: Nvidia’s slump, Anthropic’s listing turn spotlight on Big AI’s need for new governance frameworks
+    url: https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbndhWHQzZ1hmMzRtN05qVlYzd0VQNDZxUHpXZDFHbHBFY25zbHdwX2ZCU29vZkpTWjkxeTVqNzM0cG56VWxFOVBwOTRHNjlOQkJReEJLRGE5U3NpSEp6RU5FTS1LQXZ6RVpiOEszMVFxOE93clB6SGl6WHc0ZElSTk5oZkRMeXlBOEpCT3E3THNtdTVUNmRBb2VGR3hrQ2otNEl6WkV1M1hubTJ1b3JTT0t1THhteFZyeFA0TDZqOUxiYjJ2WTN2c1NGY0g1ZVpYakE?oc=5
+    outlet: The Business Times
+    country: SG
+    language: en
+    source: gn-sg-ai
+    score: 4
+    terms:
+      - AI
+      - governance
+      - framework
+    status: new
+  - id: 51c58af7f3
+    found: "2026-11-23"
+    published: "2026-11-02"
+    title: Thailand Issues Personal Data Protection Guidelines For AI Systems
+    url: https://news.google.com/rss/articles/CBMivgFBVV95cUxOMU1nMExsWHNtR1VCWVdRN2x5OXo2U01ORmRCZjNpRmVCTXNuZHBDS2xpQ3BRTkFNWGQwNXpNTkNvMzB3YXEtUTBjbVBxYUNhWWJvU2pGWmd0eGRSRnhSWEk4TnhIOGdxRnNSWkdjR093dUdjN3lfRlBNVXhUbnpHTlBtQ2FlRjZDUUhGeUhsRDgyUUZFS1ZuazBsNDZqQ3pBNlBRVWpUTHJNRnFKNGF4Z3l0LXhIdEliUmRrRHln?oc=5
+    outlet: Legal 500
+    country: TH
+    language: en
+    source: gn-th-ai
+    score: 4
+    terms:
+      - AI
+      - guideline
+      - data protection
+    status: new
+  - id: 54b7917cbf
+    found: "2026-11-23"
+    published: "2026-11-20"
+    title: Executive Order No. 131 or the adoption of the Philippine AI Governance Framework explained
+    url: https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYldmQ3BGM2daYmJGLUtJbWo2ZjNzcVQ4TzFqUFVuWUIyTjZvYVRTUXlCUUxTOGNiQTdRa2NyVEtfdlN4RE9UdVRqbjdBRFliQ2stQnhoRXBvVmM2SUtyT1FNajgxZWtBNVZScy0xcUY4QmQyQ1dXQ2hWbXB6anAyNW9TUzNHaHh4TGs5djUxZ1FMYWdaTlREeWlVbDEzZnRUTW9HR01EODVnWU1GTnN5YlB6R0RLVzBxS1pUX193dDkyLUhoZ0ZMM2JzYWp4ZFd3MlJnWTBEY3VIWk1US2c?oc=5
+    outlet: BusinessWorld Online
+    country: PH
+    language: en
+    source: gn-ph-ai
+    score: 4
+    terms:
+      - AI
+      - governance
+      - framework
+    status: new
+  - id: 72874af4a1
+    found: "2026-11-23"
+    published: "2026-11-16"
+    title: ASEAN cooperation on digital trade and AI governance needed to sustain region’s economic momentum - Speaker Dy
+    url: https://news.google.com/rss/articles/CBMi6AFBVV95cUxQOUpxX3ltblpaVk9uRFFNME43cTQ1OVFtaE9BUXlxUHB2RklSRl9ycGRxekpCQjZJUHRielp0ZE9rOHZRdWlsb3B2RVV2b1FKbWJHVnJqZzV3YWlZYXR6dUVJd3N0VEhUZ2hWMFltX0doZy1BeW9pOVFMVlJpekkxQ2t0YzZUSnpHZlFzYTF1T25paUtvc2s4cml2WjZTUVZnTTNTWlcyY2RhbVB2TUhVRFZ3RkdFMlBmejlRWVNpUFJqTXFneTRNd3BGY3lsb3JOVldxVnVmLWl3TlZmTUpuMUhMeW5zUXND?oc=5
+    outlet: Police Files! Tonite
+    country: ASEAN
+    language: en
+    source: gn-ph-ai
+    score: 4
+    terms:
+      - AI
+      - governance
+      - ASEAN
+    status: new
+  - id: 7a5775437e
+    found: "2026-11-23"
+    published: "2026-11-04"
+    title: Malaysia Advances AI Governance and Technology Sovereignty Efforts
+    url: https://news.google.com/rss/articles/CBMinwFBVV95cUxONlRNN2J5b0ZraUh6U21RWHMzSlBTV1VONGE1cDRUamNReTE5WmNwNVZBYWFDTUh5bi1hNE9xVDdIa2ZVcFZXTzN5UGk3Y1F3TUxfU3NXVGYzdlUtNFdJRVJPcWhUX1VORnhENjM4RXJaeWRqUllkZ1RhdmloZGE1VVFIOW1aX2xBOGZzbTZCX1dGSjBLTkx3U1BURlRsLXM?oc=5
+    outlet: US-ASEAN Business Council
+    country: MY
+    language: en
+    source: gn-my-ai
+    score: 4
+    terms:
+      - AI
+      - governance
+      - ASEAN
+    status: new
+  - id: b6d59de4fc
+    found: "2026-11-23"
+    published: "2026-11-22"
+    title: Global human rights figures came together at Rappler’s Social Good Summit to emphasize the importance of collective action and community in fighting modern crises worsened by the threats of artificial intelligence (AI).
+    url: https://news.google.com/rss/articles/CBMi2wFBVV95cUxOdXhYVDc1NXg4UUxLY3Q5UWdIejlUakFocGxtTFlUSUltWjRxYkdMa0hubzhtT2luOW9VLV8zZmRJNVpOR2h4RUhlbEs0cW9uT0VUcDdaMUd1X2N5VnFlRVpEN21TNUNQWjRuaVZnRGxGVjFTYUtMMElzYzVWYUg0bE5sSTlPRUY5R0pmUm1nQzZBbjU2b0xDOE9BZnlqMmptS1RENFhYaGd1RnhTOHd3MFRsek8yQy01cVVxMXVoWHFTOHoteWJWNHhCcDZCQmY3U2Jwc3JsUW8tZzg?oc=5
+    outlet: Facebook
+    country: PH
+    language: en
+    source: gn-ph-ai
+    score: 4
+    terms:
+      - artificial intelligence
+      - AI
+    status: new
+  - id: c619df692c
+    found: "2026-11-23"
+    published: "2026-11-21"
+    title: The Artificial Intelligence Law aims to protect the thinking and creativity of students.
+    url: https://news.google.com/rss/articles/CBMimAFBVV95cUxPOVNjZ2xwb0Z1c1RPWTlxbnpPSW9RTldaTERUNFhTc0xFVVZvSVEybUhxZXNqcDE5ZlhpcU4wdWZuT2dJR3R4d2o3WW1vTTBkTGc2dkpQMVdMNUR2SFlJQkhnM2hTU2JQeXY4VEN5ZTBadWQxWWEzdFpZbGUtZC1rbEJNc2tIeVlxekdEYmZxRGc1VjBoWTFYUw?oc=5
+    outlet: Vietnam.vn
+    country: VN
+    language: en
+    source: gn-vn-ai
+    score: 4
+    terms:
+      - artificial intelligence
+      - law
+    status: new
   - id: bf0fc0a3b4
     found: "2026-11-19"
     published: "2026-11-17"
