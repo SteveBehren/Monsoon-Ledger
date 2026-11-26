@@ -1,7 +1,229 @@
 # Written by npm run scan. Leads are unreviewed: they are not entries and not verified.
 # To review one, set status to reviewed, promoted or dismissed. Promote by writing an entry.
-updated: "2026-11-23T03:43:31Z"
+updated: "2026-11-26T05:01:54Z"
 leads:
+  - id: 92613e2c01
+    found: "2026-11-26"
+    published: "2026-10-29"
+    title: Menkomdigi Tekankan Pentingnya Regulasi dalam Inovasi AI
+    url: https://news.google.com/rss/articles/CBMilgFBVV95cUxNajlaeWVtUXFLMnpfN3FhTFNaNkNweUhZWEhKdC0yaU1pRy1NdG9VNy1tekg0OGl2c1dTd2twSThsOVc2V3NhX2R4Z1BXOUdicFVKZmFrS0FTUVQtLVRHZDVLdHlKSDlFVk0zbTExbWdFb0ZTTlFUdm9pc0JCcWYzajdLUDUwOEZoczZfdDVkMmNUQ0RiS0E?oc=5
+    outlet: RRI.co.id
+    country: ID
+    language: id
+    source: gn-id-ai-regulation
+    score: 7
+    terms:
+      - AI
+      - regulasi
+      - komdigi
+      - menkomdigi
+    status: new
+  - id: 52be99b04e
+    found: "2026-11-26"
+    published: "2026-11-25"
+    title: Menkomdigi Meutya Hafid Ajak Belanda Satukan Langkah Lindungi Anak dari Risiko AI
+    url: https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUmNzLVcxYWFpajB1a3A0UWZOTUJ3UUVmQWQ4cjZwN1NEcnF3eW1OUmRTN3A0WUJWSEtTRDYxNmtHaTVQT0g1X2NrcmtPTlNYaGVSa0ZlNm1mV0xPQkljaXJyMzA0LWJpTlNhVmJ4aXNPdVNyaUFxeW1GeFlZYnNSS1F0Rk91WUg0Q1g0cWJsYkp1cWxqYlNtdnk1RWkyaWdUZ0l5UEVkMjNjUGdhYXBydUw1Mm80TWJzU0FTN1pTZUpkZTg?oc=5
+    outlet: Pemerintah Kabupaten Batang
+    country: ID
+    language: id
+    source: gn-id-komdigi-ai
+    score: 6
+    terms:
+      - AI
+      - komdigi
+      - menkomdigi
+      - meutya hafid
+    status: new
+  - id: 2c3f61fe51
+    found: "2026-11-26"
+    published: "2026-11-17"
+    title: Komisi I DPR Usul RUU Kecerdasan Artifisial Masuk Prolegnas, Atur AI
+    url: https://news.google.com/rss/articles/CBMipAFBVV95cUxOUnBRM2Nhc2o4V2d5eDVNc0pPVnFHS1hyLUpGSE1yLWVHeHhHMzJ2WGJVSGtrN3VaZk5XMkNTMGljc0tHdmJUaEx2eUdEUkVPSG8tZDJCemZFRGlJVEN0ZUZucHhCeGd3Ti1DN0VyNlcxdUlwc0dpQURYQzB6ZGc4bGZxSGo4T1ZWbG9yYlU1QU1hc2hPQ3pEY0xDdXYyU0tkQWtBeNIBqgFBVV95cUxNQ05GdG9YYUtKMVRPZXdHeXB4TmFoWldqa0tMQnVTUUdyTUhUMTlUNGpqR2tlUzVnNnMzdUQzczNTUWhNQUU1UWN3cXRxWE5HRXNNY3lCc0hkOUZlX2pNWGhpbG5WMmdYZGpPX2puU1U3SDduUTRBUDVOSElxYlhsOUhzMnBkRzdRN0dzaFRMY1k2aU94NFE4RG5JZUFrMG8zMVQ4MVhza1hrQQ?oc=5
+    outlet: iNews.ID
+    country: ID
+    language: id
+    source: gn-id-ai-regulation
+    score: 5
+    terms:
+      - kecerdasan artifisial
+      - AI
+      - DPR
+    status: new
+  - id: 780f30d7ff
+    found: "2026-11-26"
+    published: "2026-11-25"
+    title: BEM FH Unpas Angkat Isu Bias Algoritma dan Etika Kecerdasan Buatan, Generasi Muda Perlu Melek Hukum Digital
+    url: https://news.google.com/rss/articles/CBMixwFBVV95cUxPTFR1ZVRCTExGdXM3c1dsN1ViNEV3MG96WWxwQ0NiWEZVYjhQLXJRQVM4QWJkR2kxVmp4LThPLU9aLUlNUGZ6ZzFuZ1ZKbmtDZDlSbGtuWXRBN19CSUpmc2xOUGpDUDlfdjZEa0F0cTdJTzc3V2x1c3hYTUFsZmNFcjltNHVsbjhIc0NCN0gyZXJha3g5UDZxdC1qVkVqajg4SGpYSzRBQ2lZbGZQZEMyRVR5d0FGamRGSE1QcG0tV1hJbVl3OTFV?oc=5
+    outlet: Bedanews
+    country: ID
+    language: id
+    source: gn-id-ai-regulation
+    score: 5
+    terms:
+      - kecerdasan buatan
+      - etika
+    instrument: draft-perpres-ai-ethics
+    status: new
+  - id: 0efcf120a0
+    found: "2026-11-26"
+    published: "2026-11-24"
+    title: AI Governance Bill To Introduce Incident Reporting Mechanism, Gobind
+    url: https://news.google.com/rss/articles/CBMisgFBVV95cUxPS2lBTThJRlN0WEg5NC1kRVlPVTRfNlhWQkg4M0pKZGxSbmdYdU9GOFM1VzFyLWJDajJmN2o1U3Bsa3NmdnEtT29EUlV4aEJsVDV0aEdwNTRlU1NWOVEyQVRRZmpINVVkWmNaOVI1LVJsR0cyMXh5SEJQbEloTXlCVC1xeGNLT3pQSVV2RTgtY3VPMFRZNVhZSmRxUGg5dE83T2N4Q0M0d0hITHZqQWxwdDZB?oc=5
+    outlet: BusinessToday Malaysia
+    country: MY
+    language: en
+    source: gn-my-ai
+    score: 4
+    terms:
+      - AI
+      - bill
+      - governance
+    status: new
+  - id: 0f3d751395
+    found: "2026-11-26"
+    published: "2026-10-30"
+    title: "Bicara Digital Leadership, Meutya Hafid: Saatnya Anak Muda Menentukan Arah Pemanfaatan AI"
+    url: https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdkNuT0FUbEYxMVg3RnJCaUFjeF9aTUwwd0U2YVRIV2dpUGd0Y1NNU3E3eE5Db0hDMHFQRmM3SDVxc1hERV8yZzBFbV82Ni03bExndkFtZi1JbUl5Vjk5UHJ6aGdPa0ZVY2RVVE5FNkw0akpNeGZaM25WdndJYmxHaW5rOVY0cng5dHJrdURLTUdRbmQtNTNDY2JiaVhhOWhKMlJBOEFaYkFUdkpxYW5xTnpnczFJSkoycEdINTZxWGFDUXBtWWFRN1VfRXozbTFPQ1JOdnNn?oc=5
+    outlet: Komdigi
+    country: ID
+    language: id
+    source: gn-id-komdigi-ai
+    score: 4
+    terms:
+      - AI
+      - komdigi
+      - meutya hafid
+    status: new
+  - id: 2352b17a61
+    found: "2026-11-26"
+    published: "2026-10-27"
+    title: "Maqashid Syariah di Era AI: Menjaga Manusia di Tengah Kecerdasan Buatan"
+    url: https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRi1tcDA0ZWI2RjRUU3hCbjJMUVJwbmx0Zmd0MlFmb3I0QzdNYWVBdHpQSFFYT1A2b3RhZ2NhWW9sVkM0aUZOVjU0UWxmaTZRaHhUb2ZjRDNWZWlDdDhfTFRBMTd1WFRzSmhPTlhhalk4cXNleWVRSWpyQXNia05KUEpqWUppRFNsaGg5Q1pXZ1NPVmMySTd6d2tjRzRsUmMxRWswelUwOWlBUQ?oc=5
+    outlet: Muhammadiyah
+    country: ID
+    language: id
+    source: gn-id-ai-regulation
+    score: 4
+    terms:
+      - kecerdasan buatan
+      - AI
+    status: new
+  - id: 366aae23d5
+    found: "2026-11-26"
+    published: "2026-11-18"
+    title: EC-Council Releases Free AI Governance Framework
+    url: https://news.google.com/rss/articles/CBMijwFBVV95cUxNLUpON2g5ZHJzd1JTenlKQTNGUVdsV2JBZ2JXb05FRHJQWXZoeDRXUF8xNlFma2FBa3ZOZ1VDMkt0cmpkNURrYXMxSHYycHFzbnVCYWJZd0VzQVJFRUNVMm1xWDNyb2xybkVBRnpmZFpPM1ZYSHlCU3ZwazVUVHo5b0k3UDgzWlpodHUzeW5GVQ?oc=5
+    outlet: Wisevoter
+    country: SG
+    language: en
+    source: gn-sg-ai
+    score: 4
+    terms:
+      - AI
+      - governance
+      - framework
+    status: new
+  - id: 3980ebcc42
+    found: "2026-11-26"
+    published: "2026-11-25"
+    title: Vietnam proposes stronger ASEAN - China cooperation in artificial intelligence
+    url: https://news.google.com/rss/articles/CBMipAFBVV95cUxONWNESkJveFR2dXZPMmRvaWJhdlVIUkdxMmkxcVpBRmhhOVFFUmJ0SmNSSFNkV0RqQnE5UThoTkMtOEFwU0tsdllQSVMyUXowSFlTeWFRclN6bUlSMFhxbE9JWGpmcUJ1TVhmM0g2YjhnY0VMaWZCaUlVQUU4aDdQX1hEUkw1Y2ZNRmh0b0cxdWtrbFlEdDBkZ2VOSkFTQXlCbmVzMA?oc=5
+    outlet: Asia News Network
+    country: ASEAN
+    language: en
+    source: gn-asean-ai
+    score: 4
+    terms:
+      - artificial intelligence
+      - ASEAN
+    status: new
+  - id: 5239d77afb
+    found: "2026-11-26"
+    published: "2026-11-25"
+    title: "WATCH: Department of Economy, Planning and Development - Innovation Staff Director III, lawyer Diego Luis Santiago, presents the potential social and economic benefits of artificial intelligence (AI). Santiago talked about Executive Order 131, Adopting the A"
+    url: https://news.google.com/rss/articles/CBMi1AFBVV95cUxQc1YxUzNfSUtJTFN3NHhDdE1ZTVlGMERDemRjbkp3eVhLQngyekd3U0hqRGVYY2oyOUcxQ3FpdkZKSEpsV1Q2TWY4b1lFVVRGTEVVbjFna05OSlExMy0wcXI0RGhHQTN4XzJxVGF1VG9aNW54OUZRNXdXRk9kNktnTEhrWU1ncTUxVndjeGFPbmFrVkYxUWRqZ3BkaklVRTFTNXFnYmh4bEY1dC1KSDdKZzgxN2wyY0ZtVDJkMlNOenJWX2oxX1RrajM4dm9STGIxQmdYTQ?oc=5
+    outlet: Facebook
+    country: PH
+    language: en
+    source: gn-ph-ai
+    score: 4
+    terms:
+      - artificial intelligence
+      - AI
+    status: new
+  - id: 60ef95b62f
+    found: "2026-11-26"
+    published: "2026-11-24"
+    title: Malaysia's AI Governance Bill to introduce incident reporting, crisis protocols for high-risk systems
+    url: https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdGN5dVFJcUZYSjVDNDkxUl82MzFseE50R1oxM3BldkQ5R0luSndTR1pxVHdtbEVMM2RFdklkY1Y2WmxmRGxnWVY3ZlFORnVyVTJTdmVHTllWbmhRZ21uT0VjR291Qy1ia0NsYkt6MGtxaHlPZGtsMng0Zmd4TDVCQURCMC1SRlBtVkk1QWRDT1F6YXIxVFZJQXhFSnBTeTllc1JfX0tPbGRaZ0I1NFJOR3VUT2QwQXJEOUhkWXVuMzdhRzRpUGdoNVhhaXNuckhrdTZCdG1GVHhUSEE?oc=5
+    outlet: The Malaysian Reserve
+    country: MY
+    language: en
+    source: gn-my-ai
+    score: 4
+    terms:
+      - AI
+      - bill
+      - governance
+    status: new
+  - id: 6c00d40bd5
+    found: "2026-11-26"
+    published: "2026-11-24"
+    title: AI Governance Bill will introduce incident reporting mechanism to identify emerging risks
+    url: https://news.google.com/rss/articles/CBMixAFBVV95cUxOYVBwUG42WEZYT0ZGXzVOaFVwWXJkQ0NKY2RYSlVVSFl1UnZoblZmNWtfaWtFRjFjdEV4TG9SZFNsNFNzeC02YXhLUGJ1d0NYcktveEEyMVU5eXFWNy1zV0ZsQXNJTUhuMms5ZzVGNnF5Skd3cDhPNjhUdi0wUHpxdkFXOXgyWXNOT0F6cnJPc21IbEQ3YVVSWjBxSDh2MGFIX2Q1aFA0VmRTOUs2cFVNSXV3Z0Nwdk9JZnNaUWhmUnV3RU120gHEAUFVX3lxTE5hUHBQbjZYRlhPRkZfNU5oVXBZcmRDQ0pjZFhKVVVIWXVSdmhuVmY1a19pa0VGMWN0RXhMb1JkU2w0U3N4LTZheEtQYnV3Q1hyS294QTIxVTl5cVY3LXNXRmxBc0lNSG4yazlnNUY2cXlKR3dwOE82OFR2LTBQenF2QVc5eDJZc05PQXpyck9zbUhsRDdhVVJaMHFIOHYwYUhfZDVoUDRWZFM5SzZwVU1JdXdnQ3B2T0lmc1pRaGZSdXdFTXY?oc=5
+    outlet: NST Online
+    country: MY
+    language: en
+    source: gn-my-ai
+    score: 4
+    terms:
+      - AI
+      - bill
+      - governance
+    status: new
+  - id: c952f4af69
+    found: "2026-11-26"
+    published: "2026-11-24"
+    title: Sering Asal Klik Setuju? Pahami Hak Privasi dan Pelindungan Data Pribadi dalam UU PDP - kumparan.com
+    url: https://news.google.com/rss/articles/CBMiwAFBVV95cUxObFFpWVBwSENoVVFKU1BqVzZvbzAzTW9nSy00dG43UTRDU3Btd0FDMFhlblV5UXpQUVBGVC1TMEZ6VzY4eHgzRjZFTTlTOUpoWGV1QWVpNDZRaHBRSHdKbXJJRWc0Z3lsY19rdUNndHVvdEZWNE91TDA1STZXWjJ4MWVBTlVtV3ZtdnRDLUxhQTM4eTlXdE9PeHBsa3hjajkxLTJ4czlUU25kYjVONjdLWVUtOFRobGpLUjA5a0tpelTSAcgBQVVfeXFMTkFWbm9pbjllUzlCOWN2RDlRcnNoYUNqbHRIYkx5SmFjdVZaVzdNUk82aWhyeG0xRXNDQS1pYU9qdzVQSnRiVDlqbzlsXzY4WTNUVnlPLWRBVVR6dzhCc2RCUGtCdDV5ZlJhNmdZZXc2Z1hEd0JwZmU5QVN1cmx2Z0Z2Z3o1UWJlTHAwbllmY25tRUljQ3F4UUt2bUJVdmdmZjhybURMUGJ0UmhNT0lTOERwSVZuN3hzNktwWjVmTU5ReENUZDA1RVc?oc=5
+    outlet: Kumparan.com
+    country: ID
+    language: id
+    source: gn-id-pdp
+    score: 4
+    terms:
+      - pelindungan data pribadi
+      - UU PDP
+    instrument: uu-pdp-27-2022
+    status: new
+  - id: ce9db0f804
+    found: "2026-11-26"
+    published: "2026-11-16"
+    title: "Rappler. . Maria Ressa on AI overreliance: ‘Don’t outsource the nuances’ Rappler CEO and Nobel Peace Prize laureate Maria Ressa warns that growing overreliance on artificial intelligence could weaken critical thinking and harm newsrooms. Full story: https:"
+    url: https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaVVtTFF1S0laa2xTMEIxNHNpU2FTa2dfQTdZY1g4Zm9SMjZqYlNoNU55bUpydW9HVUJubERwR25WaUNiUTRJeTBmVHdvbWlFNWh3SnJnU1VVM1FET1dRSzRUZWZPR1NVZWh0aXg4a2Q1N1Z4ZmdiZXF1SnFOUWpUSG1MMHU0Z205VlhSNExUaWN6dDBYSjFfNU8wZ0ViM1RsRFAydG9odmlfaEEwUU1jYUJ2QjFXYW9RSWtjc1FfZHdmMkQyLWcyV2NGOHgyR05LZ05yQlVDelhELXc?oc=5
+    outlet: Facebook
+    country: ASEAN
+    language: en
+    source: gn-asean-ai
+    score: 4
+    terms:
+      - artificial intelligence
+      - AI
+    status: new
+  - id: fb8b202cb0
+    found: "2026-11-26"
+    published: "2026-11-17"
+    title: Komisi I DPR mengusulkan RUU Kecerdasan Artifisial masuk Prolegnas 2027
+    url: https://news.google.com/rss/articles/CBMitgFBVV95cUxNTkNNODcyaFotU0o4Vi1QNjlMUU5ZYm5lT21hRkVXUDlOSWRBOE9IZlBaUGxhWXlOUUVNQThxODdVU1lnSEpKUTNha3VhSEExMFVMQjd4S0JQdkhCdkxQZlQxWlRSeUt2elYwaEtyMm1UNmRmWnpac0thZkljcmx5UGotck1vWDJYelRwclM3ZzFqLWVod0pnLWUxUjF1aUkwZlByMzlvdmhRdVpPQ0dWZW8xT05EZw?oc=5
+    outlet: ANTARA News
+    country: ID
+    language: id
+    source: gn-id-ai-regulation
+    score: 4
+    terms:
+      - kecerdasan artifisial
+      - DPR
+    status: new
   - id: 9c79f012d5
     found: "2026-11-23"
     published: "2026-11-19"

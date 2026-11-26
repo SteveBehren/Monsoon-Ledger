@@ -1,4 +1,15 @@
 # One row per scan, newest first. Written by npm run scan.
+- at: "2026-11-26T05:01:54Z"
+  mode: rules
+  sources_total: 14
+  sources_ok: 12
+  sources_failed:
+    - gn-id-buzzer-ai
+    - peraturan-go-id
+  items_read: 364
+  items_relevant: 74
+  new_leads: 15
+  triaged: 0
 - at: "2026-11-23T03:43:31Z"
   mode: rules
   sources_total: 14
