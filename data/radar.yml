@@ -1,7 +1,81 @@
 # Written by npm run scan. Leads are unreviewed: they are not entries and not verified.
 # To review one, set status to reviewed, promoted or dismissed. Promote by writing an entry.
-updated: "2026-11-26T05:01:54Z"
+updated: "2026-11-30T04:14:00Z"
 leads:
+  - id: 79efcccefd
+    found: "2026-11-30"
+    published: "2026-11-25"
+    title: "Malaysia’s AI Governance Bill: What Will It Cover?"
+    url: https://news.google.com/rss/articles/CBMiaEFVX3lxTE55WmNsNVhkZWVxRWoyMWI5UFFSLWVuUDlNVHJlSkpqc0J6UXN2czB4emhjMmYwV3NoTHBQa0RNbHpocnhBMjZoWDVENlA1OUdMMlRWWWRVeEwxYTAtbG1zN2xKN2JaQ2x2?oc=5
+    outlet: www.techbarrista.com
+    country: MY
+    language: en
+    source: gn-my-ai
+    score: 4
+    terms:
+      - AI
+      - bill
+      - governance
+    status: new
+  - id: a758c386bb
+    found: "2026-11-30"
+    published: "2026-11-29"
+    title: What’s next after ASEAN’s Regional Digital Economy and AI Governance?
+    url: https://news.google.com/rss/articles/CBMiugFBVV95cUxPWmtSVVBsQWNCejJsYkxTVEhMX082Sy0xTE1PbUF6M2lraW41QUV1bzdLZEg1NFY3NVc2SjVCcUVycW9KM2RmSmU0MFVVR0h2UUdwSjdOZnpVZDdVd0xscnBuTlZJUDB4ZFBsb0VtWWMyMnpBY29QT2tzSW92ZUYtaTJnMndFYl92WkZvUEdlMWlQaGNmMGo2cld5ODF5YWRYd19CYW9WLVJCZ2l5QmxWdVlsTU1yNzlqY0E?oc=5
+    outlet: BusinessWorld Online
+    country: ASEAN
+    language: en
+    source: gn-en-indonesia-ai
+    score: 4
+    terms:
+      - AI
+      - governance
+      - ASEAN
+    status: new
+  - id: d733b6a83d
+    found: "2026-11-30"
+    published: "2026-11-28"
+    title: BARAJA AI Siap Diluncurkan, BBPKA-PDN I Ajak Aparatur Kuasai Kecerdasan Artifisial
+    url: https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQnZzM096TGJqZW9wUFdMM0JxSFJfRlNvb2NYTVlxSDROazlnLTZPYVFuWXhWLTJDVXFOV0xXVnljWDl4NlNLb28yZWV1WXdISlRnX2tWT2tyOGxpUGJGY0FjRTJ2M3lfVUdyVGtodGNWeTZPVjRCbGhhbHVOUXdsWU85WU9jVWpFVnduN3FhOEUwTDMxU0g5NkJXQUh0d1FEanRHbTY4TVdqZnJWYTRseXRFSFlWVkhSVTV3enVUS1VacTQ?oc=5
+    outlet: RRI.co.id
+    country: ID
+    language: id
+    source: gn-id-ai-regulation
+    score: 4
+    terms:
+      - kecerdasan artifisial
+      - AI
+    status: new
+  - id: dc3728865d
+    found: "2026-11-30"
+    published: "2026-11-29"
+    title: Asean pushes for binding AI governance under regional digital economy pact
+    url: https://news.google.com/rss/articles/CBMingFBVV95cUxPQTlMdFZ2bWl2Z0pEdXFiUWpJYjAzX1E5c1hEYWswTGVJeDR3aWQ0d1RneFZGTlRyV21yYlZsYmwzMWRzVmE1bGJpcV9aZHY2QlIyOUNLdDFocGVEM0hrUlNRSEY1VzlQOUtJeGt3ZWtma19wc2xkUm04Zm5TUFM2dWxOb0t1RXZaQ2hnUExmNjdEQ05zNTFNaVQ0VjlOUQ?oc=5
+    outlet: Traders Union
+    country: ASEAN
+    language: en
+    source: gn-en-indonesia-ai
+    score: 4
+    terms:
+      - AI
+      - governance
+      - ASEAN
+    status: new
+  - id: fb55f15c6d
+    found: "2026-11-30"
+    published: "2026-11-26"
+    title: Jelang Akhir 2026, Perpres AI Masih Menunggu Tanda Tangan Presiden
+    url: https://news.google.com/rss/articles/CBMiuwFBVV95cUxOc09WN2RhT1JPakgxeWNKRld1SFZZRTR3Q2RqNHI1UVYtdW9xdUtkYkVQS09aMk5PU0FrMHBaYzBhQl9TM1VBVC0xdUtyT0lJQjNBdUdJaVJ5aVlaVlVBWENHUHo0dzF0dHljZTJHa1NPRks5bXNvNmJkNlBnVHFlWi1hZk1JQjRGSGFrblY0NkNGUTNOYm1TQzItTWJvMzgxNzl6c0ZNS09aZUFNZ3FBcWxmdkxvcHAxR2I0?oc=5
+    outlet: Bisnis Tekno
+    country: ID
+    language: id
+    source: gn-id-perpres-ai
+    score: 4
+    terms:
+      - AI
+      - perpres
+      - tanda tangan
+    status: new
   - id: 92613e2c01
     found: "2026-11-26"
     published: "2026-10-29"
