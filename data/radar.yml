@@ -1,7 +1,125 @@
 # Written by npm run scan. Leads are unreviewed: they are not entries and not verified.
 # To review one, set status to reviewed, promoted or dismissed. Promote by writing an entry.
-updated: "2026-11-30T04:14:00Z"
+updated: "2026-12-03T22:06:35Z"
 leads:
+  - id: 2ba9045524
+    found: "2026-12-03"
+    published: "2026-12-02"
+    title: Philippines calls for stronger AI governance and data protection
+    url: https://news.google.com/rss/articles/CBMizwFBVV95cUxPWUc4czZEVUpnYlh3OXI3QVZ5YlBzbEJjR0pLazZJTnpkTVg2U2F2UnVlUXZjOFF4LUU0MDJoZFVkc2kwSGpnaTVtXzRqQXc0VEc5ajJUNE94Y0dVYkxFMXQwYUlNQ0prWnpkZjB0X2Y1SGlkVlJ2dHJEcVFFakdPOWxwbmJPMVc0MEZZOVJqSW1MYkhHVlJvLTRjdmc0TFhPR2dleHJjcmNzSUVnQWxIa1RGeTVHZWtkTnpMdGF6azh2VFBKQzlLenliT3otM2c?oc=5
+    outlet: ET CIO SEA
+    country: PH
+    language: en
+    source: gn-en-indonesia-ai
+    score: 5
+    terms:
+      - AI
+      - governance
+      - data protection
+    status: new
+  - id: 52ed81d569
+    found: "2026-12-03"
+    published: "2026-11-30"
+    title: Ini Tiga Langkah Menkomdigi Sikapi Pengetatan AS atas Ekspor Chip dan Server AI ke Indonesia
+    url: https://news.google.com/rss/articles/CBMivAFBVV95cUxOTFZjSnloTjFPcC1ucVRldW9uMmg4dU9RS3hGZmZMYm9zaGlTQTY2V2liRXhwZm45eDNEZU1ScENOX3lmOG1sLTlxMXpPa0htaVVnOWVCRDVCYnlBSWFNa1IxSjZpclYtSGpTRUo2VmctNGw1VHJyUHZDMHdBakluQ2xYYUtuY25hT2FIdUZnNGhBcGRhckZhQlQ5NFdTU01MRUo5NzhXT3ZvcHJHUUVBVFpFVGttUGoycXRZNg?oc=5
+    outlet: Majalah ICT
+    country: ID
+    language: id
+    source: gn-id-komdigi-ai
+    score: 5
+    terms:
+      - AI
+      - komdigi
+      - menkomdigi
+    status: new
+  - id: 80d4ed1e48
+    found: "2026-12-03"
+    published: "2026-11-15"
+    title: "WATCH: Rappler CEO and Nobel Peace Prize laureate Maria Ressa speaks about the dangers of artificial intelligence, especially for young learners. Ressa also touches on the role of AI in newsrooms, speaking on the sidelines of the ASEAN Business and In"
+    url: https://news.google.com/rss/articles/CBMi2wFBVV95cUxOd0ZrNm9vZFdlM2ZiVDFZU1MyRUp2Q2RVTFFzUWw4ZnQ1OEhEdEhwdGUtcUR0MWJKMWd6YnRPVVcwWXQxak8zTzExY3lqTEdOVXE0YWl5TDB4a0N3VWhUclRfN1lneWl2TlNWUUl3S0EwNnBPSXo1NVZoWDZMTUpfczBzSi1aSWR4TkJVQzhGVHBUQ2J3TUcxVmk3T0JYWVJfVmctVkFSQ2M5NWR3OU5XT0dqYzgwSlNwQkxvYmhhRWVjUDdsWU9EcVlHTTdqZ1dHUGpoTEtXaHhtaGM?oc=5
+    outlet: Facebook
+    country: ASEAN
+    language: en
+    source: gn-asean-ai
+    score: 5
+    terms:
+      - artificial intelligence
+      - AI
+      - ASEAN
+    status: new
+  - id: 0d72933a76
+    found: "2026-12-03"
+    published: "2026-12-02"
+    title: Ketua Poksi II Fraksi PKB DPR Dorong Regulasi AI dalam Pemilu, Usulan Ormas Keagamaan Jadi Penguat
+    url: https://news.google.com/rss/articles/CBMixwFBVV95cUxPUXNTVHAzdzEtamRvZk5MSWxBdnlQa3ZNbXlJRFpvUG5HakhJZGZ4N2t4aE81RnJSeHBJRldUd2o4WWY5VzJXMmVUejU3WmR6N2k5RUt5QlNUdGpJZlZpLU9iTFg2cVRwd05GUl9kLXlrcjk1eGZTb1lFOWpiX1pXek1lMUJrR3FGR3RZdTZOOUdJNjBDd0tyQ2VtQ2FpRFFYZEFIUXFWanZvUVFLRHE2QXhpUU9sZ1E2WEx5Vjd3UlVOX0RvRVlJ?oc=5
+    outlet: Suara Investor
+    country: ID
+    language: id
+    source: gn-id-perpres-ai
+    score: 4
+    terms:
+      - AI
+      - regulasi
+      - DPR
+    status: new
+  - id: 26378bf0ed
+    found: "2026-12-03"
+    published: "2026-12-01"
+    title: ICMI Supports the Creation of the Artificial Intelligence Law
+    url: https://news.google.com/rss/articles/CBMirgFBVV95cUxPVW9lcm83VTBQWFBxd3VtaHNqWUxZNGJrUG13T0E0bTFQSk5tYWk0WmxTN0xZVTNuS3J3RUd4dFdYNF9vMkRmaGVObDBYRG15dktNS0hpTkk4MjUzY1lXeGttZlg4eFh3TTNrYnZJdzc5dzZVT1VyempRZFVSLTIxcG1DVU1xWGRqWDlaR1dLWk1sVkNLeFhXTE1CVm5kYndId1U3Vm9Bc3doT0xfamc?oc=5
+    outlet: Kompas.com
+    country: ID
+    language: en
+    source: gn-en-indonesia-ai
+    score: 4
+    terms:
+      - artificial intelligence
+      - law
+    status: new
+  - id: 5092b92a72
+    found: "2026-12-03"
+    published: "2026-12-02"
+    title: ASEAN banks strengthen cooperation on AI governance
+    url: https://news.google.com/rss/articles/CBMiugFBVV95cUxNMUdrcXBPdmsxbFBVNU5VZU5SSTNVT09Hd1d4RlBPNlRGb0p4ZEZ1dWhHZk9NSDZEcXp2UXR2YllRRElOQ29xdkVXVzU3dFdaV3U2LWlPR21UNy1HQzRmVTJFMWQtM0hhVlhQNnlucDUzNHNFNDd6UGM1S1VHd0lSeXNfdlpzMjJyY19zckVxMU02UmhmdjZ1ZEQ3cWc5T2I4SkZWVnQ4RzFRWV9pSU5DU2NXT2xUZGQ2T3fSAcABQVVfeXFMT0tfUk9xemoxd1FZT0RITmhKbXlMN19idUxiUkFQMHRSYXRoSi1GanlpWVZaLUszNEctRWtXd1lIWEtKRFF4UEIzcFR0ZlA5b2xWYkhibkdrdEFEWlp5RFZpaHBHUkMyQjJtRTRLUUF5OUh2eDlXVlpoY3BlUUlFeXJZSi1CMDJCMmpqN3pFVENZY3hYcHZuYk9vcnBNc1dNMl92Rk9KQ2c1VWNmRmxwWHVucnFabFRPendTbHEteTFh?oc=5
+    outlet: Philstar.com
+    country: ASEAN
+    language: en
+    source: gn-asean-ai
+    score: 4
+    terms:
+      - AI
+      - governance
+      - ASEAN
+    status: new
+  - id: 7515b37a45
+    found: "2026-12-03"
+    published: "2026-11-14"
+    title: Marcos creates national AI council to oversee artificial intelligence
+    url: https://news.google.com/rss/articles/CBMikAFBVV95cUxQUXZabkhSOEgyZnNwTEpmMEdwUV9Yb0tyMTk2UEVvSGE2Vk5RcEZ0OHBkeUJGNEUwN3U3bG5rbXhMOFNQZEY0cDN4Y2N1NkExdmp1a1VOc0s1VFh4akMxNmdEdUVSZGQ0TFM0amFiczhab09XTXJRNXZHTjdXUkIzN2tCYk9NR0c3VU5SSTBybmc?oc=5
+    outlet: radar.ph
+    country: PH
+    language: en
+    source: gn-ph-ai
+    score: 4
+    terms:
+      - artificial intelligence
+      - AI
+    status: new
+  - id: c6d46d2a47
+    found: "2026-12-03"
+    published: "2026-12-02"
+    title: ASEAN banks push common AI governance
+    url: https://news.google.com/rss/articles/CBMilAFBVV95cUxNcU5jV0h0anBVNkRBX3BrSVlIN2ZJVDlhcTdVNTBKekhQbDh4ZWN4ZnFNVzhIajVnZG1GclJ2OEE0TkRLUk9JbTVua1NIMk5QSG5EdTlCRlV6bTMzTWpIV1NDemo3dEQzSWpOZzl1dkJkaldYeE1DQVN5Rm41WGpLQXpUTmVla3dWelM0RnVZSG9NZUlq0gGbAUFVX3lxTE5iR1NhQjVnSWx1ckYwZXJzTldCbFA0VDF1eUFpOE1EMFVjQWdWeGxQV2ZkRmVDNDlrWG5weE1LaGYwTmRoWEdySndKRkx3aTZkMzRKMmdNRGdVcjNYbHcyZEJZVzFtYVJETU5qV1phRTA0R0x6SFpOUy1mN2hEYzNKNmVoV1hIdEc2M2VEaHp3WkxnUmJKYV9VVTE4?oc=5
+    outlet: Philstar.com
+    country: ASEAN
+    language: en
+    source: gn-asean-ai
+    score: 4
+    terms:
+      - AI
+      - governance
+      - ASEAN
+    status: new
   - id: 79efcccefd
     found: "2026-11-30"
     published: "2026-11-25"
