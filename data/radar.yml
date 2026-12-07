@@ -1,7 +1,84 @@
 # Written by npm run scan. Leads are unreviewed: they are not entries and not verified.
 # To review one, set status to reviewed, promoted or dismissed. Promote by writing an entry.
-updated: "2026-12-03T22:06:35Z"
+updated: "2026-12-07T04:16:04Z"
 leads:
+  - id: 44b28991d2
+    found: "2026-12-07"
+    published: "2026-11-13"
+    title: "PBBM SIGNS EXECUTIVE ORDER ON AI GOVERNANCE AND COUNCIL President Ferdinand Marcos Jr. has signed the executive order establishing a national artificial intelligence governance framework to promote the safe, ethical, and equitable development of AI technologies across the country. The directive also mandates the creation of the National AI Council to oversee policy implementation, guide digital innovation, and ensure Filipino workers and key sectors adapt and thrive in an AI-driven economy. #AllYouNeedToKnow"
+    url: https://news.google.com/rss/articles/CBMi3wFBVV95cUxNcVhKZ1ljTURkUXpDVVBYVm5jNWFRUU1IMjdPUTdfRjk5V0RpdENqYTJGR3VkYmpPUkxtVEE0OXdmblpUdW1fWUZXd2FMbFkyX2dFMlJxbVp0aEJsdkJwU3BtZko3aXQ1WS0zYnpPcEVkUkYxd0xYQl9DTEtfYkQ2bDJOSVhxNHhpWVZUVC1ydDR0cTJEU244c1c2aXlocTlvVU5ULUxDd2xSeXJiVWtXMVlWNlVIVGF3Q01YN05taEhtVUdHMmM1LVFBQllmLWZrLUtnOEFiYTRfazZObjE4?oc=5
+    outlet: Facebook
+    country: PH
+    language: en
+    source: gn-ph-ai
+    score: 7
+    terms:
+      - artificial intelligence
+      - AI
+      - governance
+      - framework
+    status: new
+  - id: 743c55b4f6
+    found: "2026-12-07"
+    published: "2026-11-27"
+    title: "Menkomdigi: Kami Siapkan Tiga Langkah Sikapi Pengetatan AS atas Ekspor Chip dan Server AI"
+    url: https://news.google.com/rss/articles/CBMia0FVX3lxTE44SXBiWUR5WU5iSG1pTFVWNEZZak94Z2h4eTdobWhxREtuVHJ5OEFWZkpWUGZrQjFiZ1poem4zdlNRMGx5UXhveWkxTVA1VVRkYnByNHU0QjlFVWpuY29lVVhtTEViUldmWDRr?oc=5
+    outlet: Kementerian Komunikasi dan Digital
+    country: ID
+    language: id
+    source: gn-id-ai-regulation
+    score: 5
+    terms:
+      - AI
+      - komdigi
+      - menkomdigi
+    status: new
+  - id: aa101102f6
+    found: "2026-12-07"
+    published: "2026-11-13"
+    title: "HAPPENING NOW: Palace Press Officer Claire Castro holds a press briefing at the #ASEANSummit International Media Center on Saturday (Nov. 14, 2026). Palace reminds authorities to enforce 'maximum tolerance' on ASEAN protesters. Castro says President Ferdinand R. Marcos Jr. aware of Pax Silica protests. Castro urges protesters to hold talks with gov't on Pax Silica issues: Hindi po nadadaan ang magandang usapan sa harassment, sa pasigaw-sigaw. Castro says PBBM issues EO 131 crafting the AI Governance Framework and creating AI Council to guide use of AI technologies in the Philippines. | Darryl John Esguerra #IntegratedStateMedia #ISM #PhilippineNewsAgency"
+    url: https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMGJyeVo0NVBrMnBPOV9KLTJlQjVfczNERERUaWtvOTFzYzlBRTFvcXVyejJTd1QtRUM3ekY0UkswUDhPNUtRTVBnNHdrNUFjYi1rUW43N1lxOGZ4Q0ktSVRLbXVzSXRaNkpveTRzS1VrS25EWFp4VE9jYmdWSmJfRHAxODhZc3EwdENsQVNFQVN0NDNoY2JERm1fUWZGZHMycmRwa2NUcGdFUTRYd2hLQS1oanNvZ0dmWk1PMWxtcWltdVRXcGd1ei0zYXF2SFlHWGxScQ?oc=5
+    outlet: Facebook
+    country: PH
+    language: en
+    source: gn-ph-ai
+    score: 5
+    terms:
+      - AI
+      - governance
+      - framework
+      - ASEAN
+    status: new
+  - id: 4f52f428de
+    found: "2026-12-07"
+    published: "2026-12-02"
+    title: Hong Kong Forum Explores AI Governance and Rule of Law Challenges in Human-Machine Symbiosis
+    url: https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeGpKLWdpNTBWUHByaUdPNjBDd2ZoSzYxRldBZWVJR055ZGtVZ2ZNZ0NFb19yaTl6SEhyQ0JkdTNEUGEyRXVDWWNQMHF5Z0RPeVk1emxhaHdJOTR5d3U4ZHotQWszZGJRV3k1OGxXT2JiMGtNTGdnMlRFZnNvbE9OZkNpeWJQZWFvTjZMaExCQjVEeFRuUGdTd1VWaDNCcXFIQmxkNkNIY2x6OENya1g5d3JMVkNCc0dlSWY5UzVTcHAxd2w5NmM1WFI4QjVzczNMaXdjbkpsdGVlcXhj?oc=5
+    outlet: 巴士的報
+    country: SG
+    language: en
+    source: gn-sg-ai
+    score: 4
+    terms:
+      - AI
+      - law
+      - governance
+    status: new
+  - id: 5e81db8c5d
+    found: "2026-12-07"
+    published: "2026-12-05"
+    title: Kemkomdigi Minta Kerja Sama AI Indonesia-Korea Selaras Roadmap
+    url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE5ONHlvblBMYWl1R1BBYXVsaV9Qd3Q1S2VFblR1czdWSzhOQlBhTnV5QUkxaGZjMnVlQ2NZZWNZWXV3ZTY5WWlfZ0VNcWc?oc=5
+    outlet: Headline.co.id
+    country: ID
+    language: id
+    source: gn-id-ai-regulation
+    score: 4
+    terms:
+      - AI
+      - roadmap
+      - komdigi
+    status: new
   - id: 2ba9045524
     found: "2026-12-03"
     published: "2026-12-02"
