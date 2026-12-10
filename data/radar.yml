@@ -1,7 +1,232 @@
 # Written by npm run scan. Leads are unreviewed: they are not entries and not verified.
 # To review one, set status to reviewed, promoted or dismissed. Promote by writing an entry.
-updated: "2026-12-07T04:16:04Z"
+updated: "2026-12-10T11:16:37Z"
 leads:
+  - id: edaa9b9476
+    found: "2026-12-10"
+    published: "2026-12-08"
+    title: Ingram Micro Dukung Komdigi Susun Regulasi Kecerdasan Buatan
+    url: https://news.google.com/rss/articles/CBMibEFVX3lxTE1LaGhHdFVMZV9iOU90YUlSYVFjbkxJbEhGWlFrOE5leG5lRTVIZU1VQWc2NnpPNmYwTWtOSVZiYm84eXZHRGM3MkFBU2R2ZGdTMmVYZWRDNE9fZHhtVEdYNmY4c0twN2xZbXlJaA?oc=5
+    outlet: Peradaban.id
+    country: ID
+    language: id
+    source: gn-id-ai-regulation
+    score: 7
+    terms:
+      - kecerdasan buatan
+      - regulasi
+      - komdigi
+    status: new
+  - id: 201780a5a1
+    found: "2026-12-10"
+    published: "2026-12-08"
+    title: Komdigi Akui Regulasi AI Otonom Masih Bolong, Usulkan Omnibus Law
+    url: https://news.google.com/rss/articles/CBMihwFBVV95cUxNX2E0YThrYkduWEpucnhxY3A1ZVNYUG44UVlTZmJLWXVFTU0xd1dDeEpBVzdqWF9uRnpHeG85cVc4cjh6WUJrMVhGNVdQTU9UU3J5OEc0YXNXbGdwX0c0d09GNWxGcnUtOEtHNjRVMUlzLUhIMDFCbml6MHJaNDcwdnZCY0llSU0?oc=5
+    outlet: Posnews.co.id
+    country: ID
+    language: id
+    source: gn-id-perpres-ai
+    score: 6
+    terms:
+      - AI
+      - regulasi
+      - law
+      - komdigi
+    status: new
+  - id: 15882e495e
+    found: "2026-12-10"
+    published: "2026-12-08"
+    title: Wajah Palsu, Tanggung Jawab Nyata Etika Komunikasi di Era Kecerdasan Buatan
+    url: https://news.google.com/rss/articles/CBMie0FVX3lxTE9BQmhJUk91THlicDc4TUlvUjVoUDdMdzNLbE5ieHBDYWo3S2xyOUx3UEV4M3FIeEgtLTZmWllmSW9ZVlJ3MWlEZkU0ZzU2bUJ4WURNRXVLSXY4UWE2OVhFQURWTUxNel9hc3k2dWs3UXduanpNQWwxeTBpSQ?oc=5
+    outlet: JatimSatuNews
+    country: ID
+    language: id
+    source: gn-id-ai-regulation
+    score: 5
+    terms:
+      - kecerdasan buatan
+      - etika
+    status: new
+  - id: 2f905267b4
+    found: "2026-12-10"
+    published: "2026-12-07"
+    title: Kementerian Komdigi Soroti Celah Regulasi dalam Pengawasan Model AI Otonom
+    url: https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeTg2XzhBYXZYYTBYWXhnMzhZMFdfZjJQNi15UDE4VzIxX1ZCZE15NVJVX0plQmt5Um0xem8wZ09CZW4tN3BmTE05SU1RaHpyZHdWQlJKV1pZc1gxMWJVeW1EeUZib2kwWU42ZV9wNUJpd1FBc1VDbFJtamJKS1luSFlycjlMeTgwR2lwRVR4MEFDRGYzUGZVY0VvbEpra080VDJZNkd6MUliREtqR21MOEx4TnhNWWNfY3lzQ0ZmaUMwQ0RmcVI3R9IBzgFBVV95cUxQVGN5VWIzSUl6VklKMURBMkFDdUotU0JOYW9Nb1FZNzZMUlNTMm40dGE0bWFIemc3bFNINWxWZFU3NlJtOHhqSE9tQTRnSmRoZWViVlVrQmZfanBQNURkNUhQOVZGaU8yOHhwWEpCcGhWazFGQmlFeWw0OXdFMUZXSTQ3bGt2RFNobWF4T3NaZ2Ezc0VJcmFPWFRmUDlHM0lBaUFxR2oyR3FPdDI4azlUNkN5WndYaUdkbTlkalNpS0w1SHpOTWhTQnZQY0JrZw?oc=5
+    outlet: Katadata.co.id
+    country: ID
+    language: id
+    source: gn-id-perpres-ai
+    score: 5
+    terms:
+      - AI
+      - regulasi
+      - komdigi
+    status: new
+  - id: 5898c6bd37
+    found: "2026-12-10"
+    published: "2026-12-09"
+    title: Peta Jalan dan Pedoman Etika AI Dipastikan Adaptif terhadap Inovasi
+    url: https://news.google.com/rss/articles/CBMivwFBVV95cUxOOXM0X1d5NHpncms5TXI0UkVjVVJENW1pOUtxSjg5MEFoR1RVYkp4MnBCanRYcTNzbkd4a0pJUk1QcUVPZmoxbTVLNW9fRGpsNl9ZSm0xYlZfSGpXVlU0MlctWXRZVlhBNlNCLTJjcFNsVjRBVi1BSVZSZTZ5TVFhVkQ2UWJScHcxaFJqbVJiNnc0dTYzdjAxbFFMajUzT25KX2xhT3V0Zl9Ib1BCM0dYN3FXQW16TUR0WHlRVWJtMA?oc=5
+    outlet: Bisnis Tekno
+    country: ID
+    language: id
+    source: gn-id-komdigi-ai
+    score: 5
+    terms:
+      - AI
+      - etika
+      - peta jalan
+    instrument: draft-perpres-ai-ethics
+    status: new
+  - id: 58cfd6845d
+    found: "2026-12-10"
+    published: "2026-12-08"
+    title: Ingram Micro Bantu Komdigi Susun Regulasi AI
+    url: https://news.google.com/rss/articles/CBMickFVX3lxTE95cmVmcWNaR04yYkVsNFJobEEyeXREaTJrZmUwTE90ZlczejJZTlFndVIzcmt2QWc3bE1YYVpfcjgwVjBXSzFNM2ZnSnVORE1ieXRiQUh1SV9qNWg4XzBrUW9PMS1pRmxPWXVxSWozSkZydw?oc=5
+    outlet: MediaKompeten
+    country: ID
+    language: id
+    source: gn-id-ai-regulation
+    score: 5
+    terms:
+      - AI
+      - regulasi
+      - komdigi
+    status: new
+  - id: 714be547b3
+    found: "2026-12-10"
+    published: "2026-12-07"
+    title: Celah Regulasi AI Otonom Jadi Sorotan Kementerian Komdigi
+    url: https://news.google.com/rss/articles/CBMihwFBVV95cUxNcTNKdjVTMTJodXJzXzNhczI2VlExb0U3a1FlWUdKY3lRa3dOMHpGZmNMRjEzZWJ1YmtOdnJtZnF0N0xWdkh1Y0ZUMkFpdEZBbDAwTDk1b1VyR1dWOXZONVc1LXRyTkJUSUdOeEpZV0wxcFpWNW1lRWE5a0VrNEMxWlZ0cVNveUU?oc=5
+    outlet: Memonesia.com
+    country: ID
+    language: id
+    source: gn-id-perpres-ai
+    score: 5
+    terms:
+      - AI
+      - regulasi
+      - komdigi
+    status: new
+  - id: 81d3308cac
+    found: "2026-12-10"
+    published: "2026-11-18"
+    title: "Speaker Faustino “Bojie” Dy III on Wednesday called on Southeast Asian lawmakers to pass laws which will increase trade and other avenues of cooperation in the Association of Southeast Asian Nations (ASEAN), saying goods should freely flow in the 11-strong regional bloc. Likewise, Dy said ASEAN lawmakers should stand together in fighting the challenges of artificial intelligence (AI) and regulating its benefits. Read more: https://www.gmanetwork.com/news/topstories/nation/1009933/speaker-calls-on-asean-lawmakers-to-pass-laws-to-increase-trade-among-members-address-ai-dangers/story/"
+    url: https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdUt3YTg0VDd3SFBTWllPc1JOd0MxRHJNOWJrVUpleHR3ZjBQMGRqLWZqNGthd2dXeDFHRXVpVUd4Yk1Cd3UzQjdVeFlsN3ExdjZoRWEwRm5BU2NYRG01bzlmNXcxcHFNUkozSnJyOERBcjBsSGxteVcxc0FHWkdxSG9XWWNyX0F4UE9JeWJpOHU4T2ZsRDk0YU80QWlwSTJta1hvOGF0dldBckVZOWxENG5LUkF0Vk1SaGwyQVROanFkM3VOeV9sU09MWTlDem1FTTVN?oc=5
+    outlet: Facebook
+    country: ASEAN
+    language: en
+    source: gn-asean-ai
+    score: 5
+    terms:
+      - artificial intelligence
+      - AI
+      - ASEAN
+    status: new
+  - id: 8cf9e40605
+    found: "2026-12-10"
+    published: "2026-12-08"
+    title: Regulasi AI Diperlukan, Perusahaan Teknologi Nantikan Peraturan Komdigi
+    url: https://news.google.com/rss/articles/CBMiugFBVV95cUxQYjdSM0g5Nm84S1dOR0JZbFY5UVNEelY1LUZ2MXB6THlnR1VMYVlHaU5yR3VWOFRuc1EtOXM5R1RCVlBZYzBEU3dHbU9JS00yX0p1OUNtSTVxNW55Z3BhTVlTQU9HSjVGb2h5SGtjYVh2a2p6dGtwdUVqeFFtWnVmcjFGMm9ZTjRkUTIzSWxLRVN6WXVEa0E2N2FKZW1rZ0xUd3lpbGVQZlk0VEIyR3VTckxFX0p6VWx1SnfSAb8BQVVfeXFMT055YU9HbXptX2tMNXJWcS1BN01sbVlzb0tkSFdYLS1lTzlEUjM3VEk2UWFldXhYM2hUeHhSMl9jRnJrWG05UV9STXRfUWlwa05TVldOMllOanpNSHRpa0pOQ3gwY3JDdXB3ZWZWREFhdll2VGdNU3B1bkNLUDRfemx0UjI4OGlEMkRYbFFzZGhpM2ttZld5alRueDlIR001TTluMzJGdTFrYlJRMUFCM2U1WUZZT1VGVnZoWlhTcHc?oc=5
+    outlet: detikInet
+    country: ID
+    language: id
+    source: gn-id-ai-regulation
+    score: 5
+    terms:
+      - AI
+      - regulasi
+      - komdigi
+    status: new
+  - id: a14ff12364
+    found: "2026-12-10"
+    published: "2026-12-09"
+    title: Komdigi Ungkap Risiko Penyalahgunaan AI untuk Spionase hingga Deepfake
+    url: https://news.google.com/rss/articles/CBMiwwFBVV95cUxPc19QeXFkM2p4R3JLUzBhdFd1Q3h4aGZDeEUyUW1xTWVXR2huT0I2SjNEdS1xSFpSdmxKODltRUw1LS1GNm1kaWtyQ1drMWVLYzZ3WEdockp2NHYwS0tCU01fclgydFkyS1lPSTJ4QWxqT1NYVGNLUW43b1l4Vml3dUFQV2VHZmZKZ1VucmVyc3FiWmpmZHpHWHJIUUczelB0N091b012Y3NKOGtlMnJqbmJEM2ZiWkJDM3JMOHYwV2FtR00?oc=5
+    outlet: Bisnis Tekno
+    country: ID
+    language: id
+    source: gn-id-komdigi-ai
+    score: 5
+    terms:
+      - deepfake
+      - AI
+      - komdigi
+    status: new
+  - id: f580d86f29
+    found: "2026-12-10"
+    published: "2026-12-08"
+    title: Ingram Micro Dukung Komdigi Susun Regulasi AI
+    url: https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5YjFwdXZZSm9SbnhOOWdpV3EzT1BYYkRtaVJ3bVRLNTdVV2pTRVM1M3N5SjVISnVKa1oxNC1IWHJPYUhJd0xNd0FsOGMtRUtQY3o3TWJsOGRLeU1DOEZydnFwdFlqTlU?oc=5
+    outlet: Demokratis.co.id
+    country: ID
+    language: id
+    source: gn-id-ai-regulation
+    score: 5
+    terms:
+      - AI
+      - regulasi
+      - komdigi
+    status: new
+  - id: 5376c9902b
+    found: "2026-12-10"
+    published: "2026-12-08"
+    title: Benitez files AI bill vs. deepfakes
+    url: https://news.google.com/rss/articles/CBMib0FVX3lxTFByT3RnV2hvSkRQUXNfNWMwS2lwYjU4N2hZamZlRlA1aE5wbTVjdEdReVphUkRnc0NjRzZkZ3hYajZIT1c1NVhRMU93RTQzS05reXZTSERuLW1BYzh1dGI2eVB1XzZNVXQ0MHhRUjFkSQ?oc=5
+    outlet: Negros Now Daily
+    country: PH
+    language: en
+    source: gn-ph-ai
+    score: 4
+    terms:
+      - deepfake
+      - AI
+      - bill
+    status: new
+  - id: 89ed7b6cd7
+    found: "2026-12-10"
+    published: "2026-11-13"
+    title: "JUST IN: President Ferdinand Marcos Jr. has signed an executive order establishing the AI governance framework and creating an AI council, Malacañang says. | via Alexis Romero"
+    url: https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMWdCQ2FPZXJURDBqdFJuZjdaX1NBclE2YXFnaTBNNGtYdXg0cVU3eDdwWVFIZVZRRkdRc2c5YU9lWHlUSWMzbjd0eXQtT2FlTjJfMjhIeGdGRkFWZlJ1TVRqTlk4RUdDWDNIZzgzOU9DZ0plYmxEdExJNEVkY1lNeHp2aDdYRkpONDNNZ3VMTUtrWGhTSU1acjRaZWFoc0wydUdIOUVlcV9SU3c4OGhxVFk4YThLTVFVWnIwX0x0Yy1WVzNGMl8tMFE5QUFSSVdRN1YzTzRGV0JQbkNi?oc=5
+    outlet: Facebook
+    country: PH
+    language: en
+    source: gn-ph-ai
+    score: 4
+    terms:
+      - AI
+      - governance
+      - framework
+    status: new
+  - id: a1db7d33d4
+    found: "2026-12-10"
+    published: "2026-12-02"
+    title: Khozin PKB Dorong Regulasi AI dalam Pemilu, Usulan Ormas Keagamaan Jadi Penguat
+    url: https://news.google.com/rss/articles/CBMitwFBVV95cUxPaGcyY2J1VlNhNXAyMnhLNGc3YnFBVk5UM3RQNUhXcWsyeWZCdW5qbzlycnprYzRPRHdnSG9GdWd0dWxZdUhQNVlGd29RanBpYzNta3NEcEUwWjJKT2pKTEpHbnB0OFBHUUM5Y1RuQWxfN1VfZHp1MTY1OXA0MGxWLW5lNHE2WnA1WUk4SG9kZy1QRFhpWlhYQWc5aUdBMUxRUGVWblozZVQ0Q3F1UW1aalExMlJ2TG8?oc=5
+    outlet: FPKB DPR RI
+    country: ID
+    language: id
+    source: gn-id-perpres-ai
+    score: 4
+    terms:
+      - AI
+      - regulasi
+      - DPR
+    status: new
+  - id: c3529c2de5
+    found: "2026-12-10"
+    published: "2026-12-08"
+    title: DPR Tetapkan 64 RUU Prioritas 2027, Ada RUU Kecerdasan Artifisial hingga Pekerja Gig
+    url: https://news.google.com/rss/articles/CBMi0AFBVV95cUxONmlCTjFJcGRMQnFnak9tS2dUdGwtemJuVndqTmJhZzhCRFBLU1lwSnNBQVRmdm5YVjhyRkt2YVd6VE82THp0eXkxZG81ZXV1TmFsMXNXc1QxeGY5clAycHNnZjhYM25aWWVBdUotN3pFcXZLdDUtSTJPYWphSHZLNk9XVHhabzRjOUYtaGNpVVNEVHZIQnRTNjY5SWp4NXBJLWFqLW1CNXB2WXEtNjJwdlREdGUyUU1mV2l5dWNCeWk5N2pmTkN3Qkt4VkR6NVZF?oc=5
+    outlet: Kabar24
+    country: ID
+    language: id
+    source: gn-id-ai-regulation
+    score: 4
+    terms:
+      - kecerdasan artifisial
+      - DPR
+    status: new
   - id: 44b28991d2
     found: "2026-12-07"
     published: "2026-11-13"
