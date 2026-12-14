@@ -1,7 +1,159 @@
 # Written by npm run scan. Leads are unreviewed: they are not entries and not verified.
 # To review one, set status to reviewed, promoted or dismissed. Promote by writing an entry.
-updated: "2026-12-10T11:16:37Z"
+updated: "2026-12-14T10:43:59Z"
 leads:
+  - id: 7fbe20a9cc
+    found: "2026-12-14"
+    published: "2026-12-14"
+    title: "Wamenkomdigi: Manusia Harus Tetap Kendalikan AI, Pemerintah Siapkan Regulasi"
+    url: https://news.google.com/rss/articles/CBMitgFBVV95cUxQVXQ3bHJXRHVrcXhBT3lwUGVFbUNLNE5scHNTZjNIOVZuTk1hU3pMRWRHSGhnU0VyYUoweW1xUEJRLUw5TXN1bkVRcTM5QzNIem8ycUh1NHpWcnkyaFlzcHZ1MmtDbklrOU1aaWVZN0U5eVpiQ18tZ3U4cTJfVjlLS1otT3c0VUpDWEgwYnRqeHZaVHdvVi1KQmQtVlYzOGF2LTFpSjVvX09ITF93a0xBbVV6TDh1QQ?oc=5
+    outlet: Satuju
+    country: ID
+    language: id
+    source: gn-id-ai-regulation
+    score: 7
+    terms:
+      - AI
+      - regulasi
+      - komdigi
+      - menkomdigi
+    status: new
+  - id: 674a658c76
+    found: "2026-12-14"
+    published: "2026-12-14"
+    title: Kemkomdigi Dorong ASEAN Perkuat Investasi dan Tata Kelola AI
+    url: https://news.google.com/rss/articles/CBMib0FVX3lxTE5yWmJQdVJOaUJBMlRocmhSdGNtSV9VOE0yRWNMYmRWNFNMRFlUM3NfR3pUMDE4UFlYanM4TnV4TVpNenI5WWd4VTBpQzlBWjJ3Sm4tUVdRY2ZqTE5aQUV2VlFUOTFpZzNUdXB1UVpkSQ?oc=5
+    outlet: bsinews.id
+    country: ID
+    language: id
+    source: gn-id-ai-regulation
+    score: 6
+    terms:
+      - AI
+      - tata kelola
+      - komdigi
+      - ASEAN
+    status: new
+  - id: 0481db8048
+    found: "2026-12-14"
+    published: "2026-12-11"
+    title: "Wamenkomdigi: Masa Depan AI di Indonesia Tergantung Kendali Manusia"
+    url: https://news.google.com/rss/articles/CBMilwFBVV95cUxNanR1eWRoYzM2dFhlT0NjZVNIaXAzbE9KNzM1X21uU29jVTlQZ1NBOVRTQ0c1b0JZakxxbFhEcDBNeXRoYWpZTmY5RGFmclZHVDdyTlJPQWJTQ2hHbGhSTnNERGdZVnRkdkpTUDlrUTc0OEE2Y1ktTjZqY01UUW1SZ3NPcUhUZ3BBSWhIYkp3azZvRG0zbmdR?oc=5
+    outlet: Telset.id
+    country: ID
+    language: id
+    source: gn-id-ai-regulation
+    score: 5
+    terms:
+      - AI
+      - komdigi
+      - menkomdigi
+    status: new
+  - id: 1e87cffb54
+    found: "2026-12-14"
+    published: "2026-12-14"
+    title: Komdigi Siapkan Perpres AI, Tegaskan Teknologi Harus Tetap dalam Kendali Manusia
+    url: https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ2Z5U1lqcFJVeGVYQzhNR2dnZmMxWjRFcHNGNUhPMVRWTFp3Q0YyZ3lTY01yQk1FMWRzT2JYMlUwYTQxUXZBaXZtejZiWGVQakRRN2J5V1NGUVJmby1oS2Nva2xDSWJWOWlYSGVRdVRfWW9qYXNVSDJnakpVVDJteFdON0k0R3IxTHpSakl6dUU3cFh2dnpIREROM2xrUkZMVWZwZzVB?oc=5
+    outlet: Niaga.Asia
+    country: ID
+    language: id
+    source: gn-id-perpres-ai
+    score: 5
+    terms:
+      - AI
+      - perpres
+      - komdigi
+    status: new
+  - id: 4ee882ae03
+    found: "2026-12-14"
+    published: "2026-11-27"
+    title: "AI Regulation Is Evolving: 4 Governance Questions"
+    url: https://news.google.com/rss/articles/CBMijgFBVV95cUxPWTBWVWZFRVNySTBaYk00dTZXdUgzTjJBUjRWM2xobWtwc3lpTlVXWkhwbXdYR1BMdDVPLWZyVEh6ZGp5X2RjRjVTbUtYNnRkMWFISm5pRGo1UjRYcVJPQzZUWUx0QnlSNmYwN0NuRTNfc20tN3hPRFdWWTFfbDJyV3pBWVRJUzFsSm1xUlRn?oc=5
+    outlet: shattered.io
+    country: VN
+    language: en
+    source: gn-vn-ai
+    score: 5
+    terms:
+      - AI
+      - regulation
+      - governance
+    status: new
+  - id: 883566e377
+    found: "2026-12-14"
+    published: "2026-12-11"
+    title: Wamenkomdigi Nezar Patria Tekankan Pentingnya Kendali Manusia dalam Pemanfaatan AI
+    url: https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSC1JNHQzbTFiR05sT0NXS3VnZFg3aG05eHBJemR1eFgwdmdmc0FjSm1oNlJwUFdleTFOOGU0RFplTmxGYjl2TFpVcHVMbGQyUUZwYzNJNnhuMjZydW9ic2RMX3BCX203OXVjczJpQjZUOXpfTnAzVlN4OURsU3dyeEdtVngtTzNkczVrZGttYWp1ZzUydmxUWDBrXy1QZ1ZIRDNMOVFMTVJuOXN3VnppM1kwT2pjMzJ4RzB4VV81RzQyLUpOX0JWaWVuN0ZDMVU3?oc=5
+    outlet: Pikiran Rakyat Koran
+    country: ID
+    language: id
+    source: gn-id-ai-regulation
+    score: 5
+    terms:
+      - AI
+      - komdigi
+      - menkomdigi
+    status: new
+  - id: eee2609a08
+    found: "2026-12-14"
+    published: "2026-12-12"
+    title: Wamenkomdigi Tegaskan AI Harus Tetap dalam Kendali Manusia
+    url: https://news.google.com/rss/articles/CBMioAFBVV95cUxNczNqN3hJcHp0eHh0S2tYaDh2U3NfOTN3Q0VoWTY0NUFHUlVLbXVvZmlLYU5pT21CVXViX0xpX2hVOGhSTk5rWWRVZVEzdGZKenpWckNtamlicmVyNGNBV0d2LTdMcGF2bmZnM3BuOVh6NFR6bF9wNWZJMXJtSVk2cnd2TE0yeGNIb0twUWYxaDAyWVFBNlU4a1VTR0lfR2M1?oc=5
+    outlet: Berita Nasional - Media Pencerah Bangsa
+    country: ID
+    language: id
+    source: gn-id-ai-regulation
+    score: 5
+    terms:
+      - AI
+      - komdigi
+      - menkomdigi
+    status: new
+  - id: f685202914
+    found: "2026-12-14"
+    published: "2026-12-14"
+    title: "Wamenkomdigi: Masa Depan AI Bergantung pada Kendali Manusia"
+    url: https://news.google.com/rss/articles/CBMipAFBVV95cUxQQlFuSnFWNE1pSUFNTTFscENqMXpObEtVMHVFT3FGNDdBTThEUk1XczYwVVhtUEtrS1Z0dnBoU280VC1xMjJqWTNwTFV0SzRONEJLejU3NG8xTHF6VjNYWHNMb050OVJXRzlxTERPODlMaVRERnNRaWZVUFhubFYzQW9NQmp4a3c1R2tPamd0TXQwUWtpTEZqazJ6UHgtMGdQTHJfYQ?oc=5
+    outlet: RRI.co.id
+    country: ID
+    language: id
+    source: gn-id-ai-regulation
+    score: 5
+    terms:
+      - AI
+      - komdigi
+      - menkomdigi
+    status: new
+  - id: 5e24d6ee27
+    found: "2026-12-14"
+    published: "2026-11-26"
+    title: Jelang Akhir 2026, Perpres AI Masih Menunggu Tanda Tangan Prabowo
+    url: https://news.google.com/rss/articles/CBMioAFBVV95cUxNbkxkRTM3dTcwZXZpTjVlMG1GUF9udmhIbjh2WVBoekgwam9HLUMzNVhHQnRPUms4ZjVoNVpQYUJVN0drWGZsQ28zRjJPMXI1aHZ0eEJ3OUZSSG5zbDVJeTBqYjRLQklsbUxHcmFRcTR3S1otaWFIb2lXWURkcWV4ZDNwRU5HWGZlbXBMVGZrWmd0MGpxbndwQkZyUjR3TTdE0gGmAUFVX3lxTFAtSFROdmtrUDg3YVJZTVRfclEwZEQ3M1h5TEFvWHotdVZhVEU3VkdqNl94a0JUXzFNX01MaklCQ2FHX2w0UWFnX2FkRUJJMW5fLWNjbmVsX01BRjB3b1FvNEUxOW9JbHNWWnBpTWNhVkxpS0ZMc0o3QXQ0MXJKWXNxQVBsRWVRNFJDcTlRUERzeGlpUlVDSzVIMGVGVGVXRUVIbnhUS1E?oc=5
+    outlet: Espos Indonesia
+    country: ID
+    language: id
+    source: gn-id-perpres-ai
+    score: 4
+    terms:
+      - AI
+      - perpres
+      - tanda tangan
+    status: new
+  - id: b5892901f9
+    found: "2026-12-14"
+    published: "2026-12-10"
+    title: Kebocoran Data NPWP DJP Soroti Etika Informasi dan UU PDP Halaman all
+    url: https://news.google.com/rss/articles/CBMiygFBVV95cUxOTFZXcTR4aVZBTnRlTnBNQWhndURfTkpFcjF3S0NpLUtMTERHV0JaRURPV1NMWXZ0RFRJYXJhR2E5S2ZIeVAzbVBscHJEQTR3M3NVYVBKQ1lVNERwbWs5T1MxVy1XSlYydFpNbGJMeFpTNEwxc3VnZVh5TG5HUUw4MjRIOFMwRzJwc2lXWnRQQVRvUE0wV2J1aHlPR3JfazNuenVlVDhBV0Q1c0ZSYkR2RDQ3a2lLRk9QVC0xQzRla1p3Zy1iRDlPaXVR?oc=5
+    outlet: Kompasiana.com
+    country: ID
+    language: id
+    source: gn-id-pdp
+    score: 4
+    terms:
+      - etika
+      - UU PDP
+    instrument: uu-pdp-27-2022
+    status: new
   - id: edaa9b9476
     found: "2026-12-10"
     published: "2026-12-08"
