@@ -1,7 +1,156 @@
 # Written by npm run scan. Leads are unreviewed: they are not entries and not verified.
 # To review one, set status to reviewed, promoted or dismissed. Promote by writing an entry.
-updated: "2026-12-14T10:43:59Z"
+updated: "2026-12-17T03:14:46Z"
 leads:
+  - id: 00845bf48b
+    found: "2026-12-17"
+    published: "2026-12-11"
+    title: "Wamenkomdigi: Manusia Harus Tetap Kendalikan Perkembangan AI"
+    url: https://news.google.com/rss/articles/CBMijgFBVV95cUxQRVY2LTRZTUhFcGdYbTM1ZllkVE5HSU1IZ3l0bXFmdUV6cmEzRVZQdUpveGtiaXZORk5nbGE5SmVqZ2dBdUhGeWtyeG0yendnWGZLeF9BejI0NTVoTnE5bktybUl1M2NHU2lyZVItX3dta0lzeGJGUjY0LVB5MFFoeDZpLWxVSGU4bjNtZ2Rn?oc=5
+    outlet: rayatimes.id
+    country: ID
+    language: id
+    source: gn-id-ai-regulation
+    score: 5
+    terms:
+      - AI
+      - komdigi
+      - menkomdigi
+    status: new
+  - id: 0be47f1dfc
+    found: "2026-12-17"
+    published: "2026-12-14"
+    title: Mengawal Etika Kecerdasan Buatan di Tengah Banjir Bandang Kemudahan Akademik
+    url: https://news.google.com/rss/articles/CBMimAFBVV95cUxPTHVKWHF3VzY0NmZNdXZkMlBDaGM4UlRTUXhXVmdjWXJjOHNnYlZtWGtXUjlxNVRNU0V3UmxPZjBEREhscUF2R3dSdm1jRTdLMmxSV3l6Z1BubzJQZUpGV1owcDBVQm56Y1h6bEN1YW1TZ1VreHB2Zk1vU0Z2VE9Ga1ZyTWlLR1BScHU5RXVpbUZnOGp2d0kzVA?oc=5
+    outlet: PWMU.CO
+    country: ID
+    language: id
+    source: gn-id-ai-regulation
+    score: 5
+    terms:
+      - kecerdasan buatan
+      - etika
+    instrument: draft-perpres-ai-ethics
+    status: new
+  - id: 577b330375
+    found: "2026-12-17"
+    published: "2026-12-16"
+    title: "Komdigi: Pemanfaatan AI di keuangan syariah butuh regulasi ketat"
+    url: https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYkowUlV4cXZkVlU4V3VRWU9fWEtiMkE3UlhqcXlfY0ptQUJ3NVNJc1hoMVI5NEFkenZKNDhhZG55SVhiak4zaktzZjFBQXI2eHRfOWhLQVk4ZDAtZnVUcnVkOTh6Qmx5NGc1a0s0VEpUNWN3UEVWcV9LanVzNTdseGpyWnFLVTFocUhhV1RpNWJFOXFORHQ0Q01pWEFmdUNOc28wV1VYdE1ZV1U?oc=5
+    outlet: IDNFinancials
+    country: ID
+    language: id
+    source: gn-id-ai-regulation
+    score: 5
+    terms:
+      - AI
+      - regulasi
+      - komdigi
+    status: new
+  - id: 81b511b750
+    found: "2026-12-17"
+    published: "2026-12-14"
+    title: "Leaders AI Governance & Regulation: Securing Agentic AI"
+    url: https://news.google.com/rss/articles/CBMikAFBVV95cUxQYVFXNGczUjUzdmZjSWVCN2tBUmJoNTYtdG1fNk5KQktRd0xNQ3JiNW5Hd0FQUlVJdFZKNjBXTGZXY1ZjN29nVVFXd05tSjFjRW13bXBOVV9NMmJiN2FCXzNIZERJZ0xBRk0xLUhVaGM3aHltT3JGdF81RnRMVTJwcTBRZDQ2WFdSN0w1RlpiQm0?oc=5
+    outlet: American Banker
+    country: ID
+    language: en
+    source: gn-en-indonesia-ai
+    score: 5
+    terms:
+      - AI
+      - regulation
+      - governance
+    status: new
+  - id: 87b5f9312e
+    found: "2026-12-17"
+    published: "2026-12-16"
+    title: Komdigi calls for strict AI regulation in Islamic finance
+    url: https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ0VBdkp1ZEZQZzNwXzdjT0JZODNVWGV4Y090VkhKYmVSNjBJWkt2cExnZlBHc05NODNrYVVKMmZDNU5LRzZvdnlMYUhPWm14MXl4NXpJdm5ycEgtTEM5S2xSZHUzREJtTVFpS1J1cTg0VUp0VHJXMVRRNDBjdXNGUGVQaldZNXFXQWJpOXMwQXQwVTBxckROUGtsQUd4bW8?oc=5
+    outlet: IDNFinancials
+    country: ID
+    language: en
+    source: gn-en-indonesia-ai
+    score: 5
+    terms:
+      - AI
+      - regulation
+      - komdigi
+    status: new
+  - id: b2d12fef4b
+    found: "2026-12-17"
+    published: "2026-12-17"
+    title: "Di Balik Kotak Hitam Algoritma: Etika Kecerdasan Buatan, Bias Data, dan Tanggung Jawab Profesional Sistem Informasi"
+    url: https://news.google.com/rss/articles/CBMi3gFBVV95cUxQaXJieGM5TEo4MVdsaUJyaGNHVEgwcURDMDF5Y0NLbU0xN2U5OWZFV09PZkJJLWFLanJvWlVXVFNCQlRDT3lVUDNXVmZUbHkxUXFTZlhidUdvVU13eUZyUThsNTlnUHNBOTFJUENqTE0xeVdJejRObHE5V05IU19nUEZlam5XakYtTnJiem5pXzdkZHdPUDdKb0ZBS29CMVp2VHFzd2RMRnZKSnZuMmF4eVBtN2N0MTl4LVBYMHlTUTl6MU00eGwwRTJUd2YtVGJxVnhkYkszSmI2Y0R4Ymc?oc=5
+    outlet: Universitas Komputama Cilacap
+    country: ID
+    language: id
+    source: gn-id-ai-regulation
+    score: 5
+    terms:
+      - kecerdasan buatan
+      - etika
+    instrument: draft-perpres-ai-ethics
+    status: new
+  - id: d0f352b033
+    found: "2026-12-17"
+    published: "2026-12-07"
+    title: Komdigi Soroti Celah Regulasi Pengawasan Model AI Otonom | Fakta penting 2026
+    url: https://news.google.com/rss/articles/CBMihwFBVV95cUxNcDhSbU9fNU1TU3lyZm53TTdzTUFmb0tCUjNJLWgxSzh2UVdDMU9mNUJnX25aQnVWSjMxYWQwQ1NDQUx5YWpsZmhyY0NTSGR3SjBIZWlQV1pJaDk2RXVXWDlrU0JHQ2JjNlhMREQyVXFmV05BY2JveTRJWS03OWo1VnMtYklSaWPSAYwBQVVfeXFMTzc5eXNWVEFqTnNqSFpOQkVZZlVJeEEzdFVMQjNXQlZXSHQ4NUZ2cVVlTFYzeDd2RHR5UGFYckZlRXZYMHRCOHBac1g4dnNUTERRc2tkRDhMbVVkQ29zM0R3TmV3N0o3WDRfcmVVbnhGeW9CX21NVklzbkVUWWNSaEYzVXhHd0E4cEdxUlQ?oc=5
+    outlet: Harianesia
+    country: ID
+    language: id
+    source: gn-id-perpres-ai
+    score: 5
+    terms:
+      - AI
+      - regulasi
+      - komdigi
+    status: new
+  - id: 0da65a500f
+    found: "2026-12-17"
+    published: "2026-11-24"
+    title: "WATCH: Senator Robin Padilla takes issue with groups \"demonizing\" artificial intelligence, urging the Bangko Sentral ng Pilipinas (BSP) to speak up in favor of AI adoption and foreign investment, during the Senate plenary session on Tuesday, November 24. BSP Governor Eli Remolona, however, cautions that the technology does come with some risk. Updates from Rappler app: https://rplr.co/FrontPage Subscribe: http://rplr.co/RapplerYouTube More videos on Rappler: https://www.rappler.com/video"
+    url: https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRl83MmZhTkV1YmFGUDdKRlc0UjhtVjE0N2lJTURIUXlWVFJnTXhNbUxXdmFmSXFDbHdiSURsWV9IUHdnaGJhVU1YQ0JtY2JacExib084SkN0ZnVoNGxDcGh2V1lTTkR2c2tvNFRmZUk4cnFQNVowUUNrRlctSFpMNE05T1VDOEhUcGNCanB3U0tkMzNuc3ZIeldpLXpNdC1KS21FaDNSUHN6VTBPZHplQlI2UXpnaEJRUnU2Q3RLTGFQNWhIWUZPUXktNUJsNThwRVlhMkl3RUxNU1U?oc=5
+    outlet: Facebook
+    country: PH
+    language: en
+    source: gn-ph-ai
+    score: 4
+    terms:
+      - artificial intelligence
+      - AI
+    status: new
+  - id: 387b6e3376
+    found: "2026-12-17"
+    published: "2026-12-15"
+    title: Five questions every D&O underwriter should ask about AI governance
+    url: https://news.google.com/rss/articles/CBMiygFBVV95cUxNVDZRb0kwczQ0bTZCb2VPTVIwd3JiTzBfeC05UXBaV0p4UHlBMnptcV9aT3RoMjM5MHNzTzlWTWdwS3U4anROSjFTTTRpR0hneW11X1hCUTA1am5aVHZjc0RLR1hZTkhxLTdoVmZPM0I4b3U3aE9Nbi1TNzNsMmhYWTFVckZ1T1dwal93ZDJRdVExbldEVjdjRGQxazdGUEhuZU5ycnFzR2t5anlpWTUxWXRjejJ1MGRzM0tnaXZuMXU4VFFyd0lHZEVR?oc=5
+    outlet: Kennedys Law LLP
+    country: SG
+    language: en
+    source: gn-sg-ai
+    score: 4
+    terms:
+      - AI
+      - law
+      - governance
+    status: new
+  - id: 74eee1a5a2
+    found: "2026-12-17"
+    published: "2026-12-16"
+    title: "Zaidi Zabri: AI governance in social finance requires policy framework"
+    url: https://news.google.com/rss/articles/CBMirwFBVV95cUxPYkNhck1NQW95ZXo4OHl4QzZRbjg5WnptRXVCcC1mLVFodFlRVkFsUzNHUUJwa1hZTlRnVHA5UGR3dzk3NWpuWXN2c3AxWnZnVnlvcmZKZEpkcWxjdnhnQV9UV1YzS3VnRE1EUnhhR0lPUVVqQzdDdGJ0M21ZWUpUbG1VWWNhUkEwbHpyWHpqZnNGOWNDTkVWeGJWZUdISlY1V2RGS1ZfOXZEVXhNZjNJ?oc=5
+    outlet: IDNFinancials
+    country: ID
+    language: en
+    source: gn-en-indonesia-ai
+    score: 4
+    terms:
+      - AI
+      - governance
+      - framework
+    status: new
   - id: 7fbe20a9cc
     found: "2026-12-14"
     published: "2026-12-14"
