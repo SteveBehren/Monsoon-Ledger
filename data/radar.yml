@@ -1,7 +1,278 @@
 # Written by npm run scan. Leads are unreviewed: they are not entries and not verified.
 # To review one, set status to reviewed, promoted or dismissed. Promote by writing an entry.
-updated: "2026-12-17T03:14:46Z"
+updated: "2026-12-21T02:01:28Z"
 leads:
+  - id: 2745c8912d
+    found: "2026-12-21"
+    published: "2026-11-24"
+    title: "Philippine News Agency. . WATCH: Department of Economy, Planning and Development - Innovation Staff Director III, lawyer Diego Luis Santiago, presents the potential social and economic benefits of artificial intelligence (AI). Santiago talked about Executive Order 131, Adopting the Artificial Intelligence (AI) Governance Framework and Creating the National AI Council, in the ongoing Visayas Regional Roadshow in Iloilo City on Wednesday (Nov. 25, 2026). | Perla Lena"
+    url: https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZDZVT1MxV25fYnFQaW81WDFuN2tMQTFZel9pRWQtMzBFalNlc1RYZDEyem9ZdGptRVMtSW02UnlTNkhrS2hla0RDR09WdWRZVGFLRVRoNmt6YklQZVlqVmpUZmlBblRsa0lpZnlsZEN6V05mbGRVWkJXYW9yVW42Z0Yyd25GZnVqM1VLS0MtRlM5TS1IZGRmWUVaenZkUVNTN2ZVT0RUVmpRRTBCZ2JDOE5WRXVWN0hKLXNxd2diZmo1c1pPMDZ5bHJwejVYU3pnQ2FTbVhB?oc=5
+    outlet: Facebook
+    country: PH
+    language: en
+    source: gn-ph-ai
+    score: 7
+    terms:
+      - artificial intelligence
+      - AI
+      - governance
+      - framework
+    status: new
+  - id: 139a2223d5
+    found: "2026-12-21"
+    published: "2026-12-19"
+    title: Usai Deklarasi Doral G20, Meutya Hafid Siapkan Perpres Peta Jalan AI Nasional 2026-2029
+    url: https://news.google.com/rss/articles/CBMixAFBVV95cUxOMHlmcVhXcWpFT292Z3JsVmlQaG5YLU9sWkRVdnF1UFRuS005YmZnUlA3UllqdFBjZzRPUmhQOW43UFBQUGVXWlV0aXEtWUR5dzVvYjlxT2ZTQjZNN0IxLTlhWlpmR25ra2VUQURGZTdraUdPMFhnMmVZSlduTHBhS3BkdEM1M1BMTjFDdjFPWll1N24zUmpkalRBSHh2LUZ2UHo1a3pvdFkwZEJiWGVaUnhXNWhMZUVqWVh5S0ZfSnhSYldV?oc=5
+    outlet: NNC Netralnews
+    country: ID
+    language: id
+    source: gn-id-ai-regulation
+    score: 6
+    terms:
+      - AI
+      - perpres
+      - peta jalan
+      - meutya hafid
+    instrument: draft-perpres-ai-roadmap
+    status: new
+  - id: 2b28d5719d
+    found: "2026-12-21"
+    published: "2026-12-19"
+    title: "Menkomdigi: Diplomasi Presiden di G20 Buka Peluang Penguatan Ekosistem AI Nasional"
+    url: https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOThjMkh5Rm5HdW9JSnBOOVRHSDVIT1FlNWpDaGR6bDNPTm9OQncySEVIS0QyUXFLdlJCNnVqWGRYa0hOaXRVRWZaenBlSWlMcTRsaWFMclptTmpLakRhaXliSVBMckhvQ3VnV3lrdlNHU0V1TWpid1R4ZzhDajJyN1VPdW15U0l0Z3RFWHE2MkpOMkY2X09JdkhNUUZ0NFN4VkR4UWc3Q2RPTzBWa25pUnlocEU4N0FTeHdQNWxtMFQzRDA?oc=5
+    outlet: Pemerintah Kabupaten Batang
+    country: ID
+    language: id
+    source: gn-id-komdigi-ai
+    score: 5
+    terms:
+      - AI
+      - komdigi
+      - menkomdigi
+    status: new
+  - id: 3e7dcfcad4
+    found: "2026-12-21"
+    published: "2026-12-04"
+    title: "The AI (Regulation) Race, Industrial Development, and International Economic Law: Towards New Digital Economy Frameworks"
+    url: https://news.google.com/rss/articles/CBMitgJBVV95cUxQakdHbVRQYVprWG5qdmdBekZRanpOMlhDNElfZDFuMmVISVlhSDZ6eW95cjJJM3U1VzRNa29SUVo5eFBpZ1RudTVLZG1jSmExNWdxTnpfWjU4QjMyODhZd2NVSV80b01QU2NPTENzTEVnRURyZFo5RWkzRlJ4V0xWMTNsVkFDT1ZjWHE4QWM5V2lmU09HbWpLbi1LY1gtclRQd0ZQSEhTWXRNTHdOamJzaU85RFlnWTFobjJ5U2ZlZHV2RzZ1cWhqa2pwS09USEVCMWZySmNQYXNIdHJKYW9NaDBseTl0VTRFU1pwa2NmSk1YOHE2elZEbUZ1YnJYVVI5TElKSlk2UENEaFVZcE45Znc4TzVDZWJOeTlBZEFGVkZZVFJFd2s1VUZIWUtnaTczbmNlZWFR?oc=5
+    outlet: Cambridge University Press & Assessment
+    country: SG
+    language: en
+    source: gn-sg-ai
+    score: 5
+    terms:
+      - AI
+      - regulation
+      - law
+      - framework
+    status: new
+  - id: 70554d0fb0
+    found: "2026-12-21"
+    published: "2026-12-19"
+    title: "Menkomdigi: Diplomasi di G20 Buka Peluang Penguatan Ekosistem AI Nasional"
+    url: https://news.google.com/rss/articles/CBMiwwFBVV95cUxPV3lSWVd0U1pOTnR0cVM4R2h1Ync5Unp0aF9DNEd5N1BmcngyaXNlNV84dERGdklxaldQb3lGbEJXMTNERFhYNm1RNWw5MmhjcTJJUE9xc2ZrdlIxLWNBYjFkemRZcFNYYzNuRm1ULVphSzR5VGRTd254M3pNeTY3TzNqMGtYVGxsTXlHcUtIYURQWkFhVWVOYy1qU0Jtak4wVnlUQXZFaXFWYmF2VjNGR3lqLUxyNGQwVVlhTENtMVJMTjDSAcgBQVVfeXFMUDlTRTMwelVBVjV6VGlvV0FHTWVsYVFDVVVGb1VUbk5YXzNoTEs5Szh4WEZTRmpUMThldFBCY2gtN05nVk00Zi0wOS1OZnhuY3V5LUQzWnlvVHRfOFRjUUJHMDVQZlk0Wm01UmJDN2N5bUIycWFuaEVXYUpTTmRYeXYxV1JQNDV6cnhKOV90Wk80aGlyNXFxaXg1TFlUZ1RPUWdwRk5uZkZ1eFRfWDI2WkhYUFk4eGpXTElDQ1BlSmRDM2tjV1NxcFk?oc=5
+    outlet: Katadata.co.id
+    country: ID
+    language: id
+    source: gn-id-komdigi-ai
+    score: 5
+    terms:
+      - AI
+      - komdigi
+      - menkomdigi
+    status: new
+  - id: 75880eaaca
+    found: "2026-12-21"
+    published: "2026-12-17"
+    title: Pemerintah Perluas Regulasi AI untuk Perkuat Tata Kelola dan Keamanan Teknologi
+    url: https://news.google.com/rss/articles/CBMib0FVX3lxTE5maDdocjJLS0lueUVHLXBtRDJrRUFQLXVjQ3BIY1hoTlgxMnI5WHlCY1pXaXVCaTFoYXN4Zjk4elltTlZidDBGU1FpTmZlRFE1UmlSVllsT19oczcwOUIyWkUtSEJrcUd6QVRVckhUZw?oc=5
+    outlet: www.suaralandak.co.id
+    country: ID
+    language: id
+    source: gn-id-ai-regulation
+    score: 5
+    terms:
+      - AI
+      - regulasi
+      - tata kelola
+    status: new
+  - id: 992abb3361
+    found: "2026-12-21"
+    published: "2026-12-18"
+    title: Diplomasi G20 Buka Peluang Perkuat Ekosistem AI Nasional, Kata Menkomdigi
+    url: https://news.google.com/rss/articles/CBMisgFBVV95cUxQYTJDdXVlWHRpMlgyRGtfdGc3VWtVVHhGSUViaUJzWENOekJzRmxTSTVxMHFtWldlc3dyX1lEMjlPbDhIZU9uSk5FdDhZUzBvM281R2JkU3pTbEZJcWxLb0J1Uml1S25BSngxZGhtaklveEhtSldTMldnZG5sR29vR0ViZ1JHWmFJOWw3dllDelc0T3ItRE9aTmhwbEw2c3lLQnZUU09PZDFVVURLaWRuYzVn?oc=5
+    outlet: NTVNews.id
+    country: ID
+    language: id
+    source: gn-id-ai-regulation
+    score: 5
+    terms:
+      - AI
+      - komdigi
+      - menkomdigi
+    status: new
+  - id: 9fa37666ef
+    found: "2026-12-21"
+    published: "2026-12-18"
+    title: Komdigi Tekankan Regulasi Etik Pengamanan AI
+    url: https://news.google.com/rss/articles/CBMijgFBVV95cUxQN0hDdDNpYk1TVFkwcE42a3MyNTI0Y242NzIya1Atb0FsMjZGU19abzU2OHFSTWdxWkZ2OG9xTWl3Ny11V0Z4SlJUNWlvWGYzUE1RN1UyeERCSk5wTGgzU2xQSF9xSzZsVHlHdXNReUJrakpwQy14UmdGcW9uLW9IZF8yeXFzLU93ODR6UjhR?oc=5
+    outlet: Tribratanews
+    country: ID
+    language: id
+    source: gn-id-ai-regulation
+    score: 5
+    terms:
+      - AI
+      - regulasi
+      - komdigi
+    status: new
+  - id: ab5ed60717
+    found: "2026-12-21"
+    published: "2026-12-18"
+    title: "Menkomdigi: Diplomasi di G20 buka peluang penguatan ekosistem AI RI"
+    url: https://news.google.com/rss/articles/CBMirgFBVV95cUxNYW12RGc2MWxHd2RMN0l3YXVEX2U3UEpheWNac1pzZ1NiYkFoa19lWmRXbTI4b3J4c3FmQmVuYmtoMWllWEYtd3NvNUFObDBKT2Z2UEdaQWtTbno4VnB0eWd1SHd1VHJHdEN4THlXdEtwUG9kUVU4M3BnQk1IbUdZejU0SFQwYXJ6T2RZa3V0akZRdk1FazBJaEpyME1oTjRBTmRmRk9RT2s2SjhFeWfSAbMBQVVfeXFMTVdjT1NDWHdUMkZuX3k0ZzNfYjJJQmUxYW40bzQyMm0yN2lqSDZZd2pFd1d3ZHhUVmRqWDdxV1pZaDdrOW05WXJwMHBaLTdLVGp1ZlZrUjV4aUE2WVl5Y3A3M25KUjZRcGhxbmE3NmhDb2FBdFpyV19TYkZKOWtJS3ExVGc1SXRORFlpVmRCMG5FV08wem9yY2VvMEtfTks2RGJjTVJVTUtxakpfMUpBc0w4aDg?oc=5
+    outlet: ANTARA News
+    country: ID
+    language: id
+    source: gn-id-ai-regulation
+    score: 5
+    terms:
+      - AI
+      - komdigi
+      - menkomdigi
+    status: new
+  - id: f1f64abd46
+    found: "2026-12-21"
+    published: "2026-12-18"
+    title: "Vonis 1 Tahun Penjara Kasus Deepfake AI SMAN 11 Semarang: Ujian Etika Digit"
+    url: https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUUg0SzlOTmo2dFN6WlUwaUdJUmxzRTJfZEtDb1U3RnAwYm55YXNPekU5UXFLemJNOE1WTk1iM1lsSzdwQ3o2amgtb016b3FFLXpCcjdMSjVPTndTSXh6dDJFUEZUSkNsZDNpcWlWWWpMdkJ6NDE0T3JfLXYtMmNTaXNkMFFxZlFKN3gwa19EV2FQXzdxMUVvVDRZWlB6YkNSMzNlTmVYRVJZSUJUdnFOQXdRcHc4U0s3WTJ2ZlVJT3pXUFZiakRaYmd5TDZiRVhnTjBPNExB?oc=5
+    outlet: Kompasiana.com
+    country: ID
+    language: id
+    source: gn-id-ai-regulation
+    score: 5
+    terms:
+      - deepfake
+      - AI
+      - etika
+    status: new
+  - id: f49381f2cc
+    found: "2026-12-21"
+    published: "2026-12-19"
+    title: "Menkomdigi: Diplomasi Presiden di G20 Buka Peluang Penguatan Ekosistem AI Nasional - kumparan.com"
+    url: https://news.google.com/rss/articles/CBMixgFBVV95cUxOa00zVWJ4Z01tSzlWNV9tRXJBNVc2NkZ1Rm5KSURsdll5Ykc3WHdjRXBGODdNRVByUHZPZ1NQblNJalg1VnlhVEJRSmhiVmJ6S3hJVnNIUktPQkh1cWo4aUMzX0l0LWJjMXZ1ZXkyQlpPS3d1SFVHU21FZ2VjMEhsRW12Um9ZbFVtVFU1LUJUODZUWTFWdTJIUmZFazVrdkUtckZjRnNyTE0wQTFEOXFPdGJEVlF5V241di1FLVA3WGpWTkJfVkHSAc4BQVVfeXFMTVN5MGFQNFIwZmhJZVYzdEhwMEhoRTdHSHhjSVpfdjhRc3dzR19BQVJXS1JmaHNranhCTjhjMDVXSDN6TUNTaGJ4RzFSdlZURFA3Q3pEUll6R0hVUmdlYWVvMk1fRWhGczhNY09Bb3RjMlZnc2pwMzVDc1RsMkxlaGtPN0JJbTQxVGZMX21hV1N6SHh0VW5JTjNPSkUwUElyRnNiY2dGYnh0ZVhSNGlDYl9GNk1EMmdGbkk4Skpvc252bXc4N0IxN1h2Q0Vxdmc?oc=5
+    outlet: Kumparan.com
+    country: ID
+    language: id
+    source: gn-id-ai-regulation
+    score: 5
+    terms:
+      - AI
+      - komdigi
+      - menkomdigi
+    status: new
+  - id: 0d324501f3
+    found: "2026-12-21"
+    published: "2026-12-17"
+    title: AI safety exercise to inform national incident response playbook, governance bill
+    url: https://news.google.com/rss/articles/CBMiygFBVV95cUxNc1dHd2N3RkJvNXlqLWFucmctRU13cGJETWhaeC1BUkVfUFczcFlGeU1rWkNEZTJQalhkR0VjdEhHWloxV3YzdW1jelRCVWtoeFdhWXptTnJBRjJuaUttU2w5NzZBVllNZGNLaW9WMnJxVW9TT3FuZTFxZy05bVdBRmpwRTBhem4yalJKMWg3M3NEdVQ0d2I4SzZSUVRYcnBJaFEzUXVjQ1JOMk9LQXBRVktocFhjSzFaNS1BekhObWo0SExZbmt5Ym9B?oc=5
+    outlet: KLSE Screener
+    country: MY
+    language: en
+    source: gn-my-ai
+    score: 4
+    terms:
+      - AI
+      - bill
+      - governance
+    status: new
+  - id: 2bfcdbacb6
+    found: "2026-12-21"
+    published: "2026-12-19"
+    title: Meutya Hafid Dorong Indonesia Aktif Atur Tata Kelola AI Global
+    url: https://news.google.com/rss/articles/CBMibEFVX3lxTE9feW9kSzd1cWxyVHcxOEVMTVJ2cFlmdnkyQ3dXM1VTTzJMYWYtSDJILW1CYllhdzJLcm9OMXJ3eS10UmdUTl9QMjlWTFNSVWotYW1wRFBuT21HX2hXc2sxTEFFTGFEd1ZiOHpEbA?oc=5
+    outlet: MediaKompeten
+    country: ID
+    language: id
+    source: gn-id-ai-regulation
+    score: 4
+    terms:
+      - AI
+      - tata kelola
+      - meutya hafid
+    status: new
+  - id: 64d1bb114a
+    found: "2026-12-21"
+    published: "2026-12-18"
+    title: 2026 China-ASEAN International Academic Conference on Artificial Intelligence Art Held in Chengdu
+    url: https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRDNRT0RZYVdLVGVRZDN0TjRKeG5tVmM0M2l5dmFRQ0xDeXZILUtmVTFOT2tDVTRzUmZYbHhoNHdNaWstR2NWMzVNM3FVQ1JDREZJOFF2ZmN4VUU2VkRBT3BPWlJOVFZCQlVTXzdpc1Z2NXVpR1F3VkhFdm91UHU0eHZlNDF1ZWhmRUE5NTBEdkxxclY2WDh1NDFZaTFod1JkQ2lOdldXbWpNVHcwQnBwczEwS2lMQWlLTG5qNEVVWHNLcG1ETXFGRHJjVENiTWNpS3J6MTE3VnoxTmU1?oc=5
+    outlet: Thailand Business News
+    country: ASEAN
+    language: en
+    source: gn-asean-ai
+    score: 4
+    terms:
+      - artificial intelligence
+      - ASEAN
+    status: new
+  - id: 68197b11a1
+    found: "2026-12-21"
+    published: "2026-12-18"
+    title: Fourth Forum on China-ASEAN Artificial Intelligence Coope...
+    url: https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWjA1Z0pzU3BuQ3ZGc21TS1VLWjdEWlR4Y2dmSERmRzNlLTU2SWdUeDJvSWUwSXVjc0gwd3Z5cXY2aWJVMWVLY2stQTJHcHRWM3lHWE9sMTJTWjRPazBuZXRpQWVrYW9kemJKRjZoZi1BQ1p3X1ltYzMwOXV1dlpYZ3ZsMUtjbEZqV3QyUDBmSnlXcFJBVThqaDZheTRISnFnbHY0VGU2YXhxSWZkTGFoaDVWZTJFZ2hLQkx2YnYwUkNBempnQVdMbFZFQ3NzSnk1N2thaGw2NkpaUW43?oc=5
+    outlet: London School of Business and Research (LSBR)
+    country: ASEAN
+    language: en
+    source: gn-asean-ai
+    score: 4
+    terms:
+      - artificial intelligence
+      - ASEAN
+    status: new
+  - id: ab7db0b499
+    found: "2026-12-21"
+    published: "2026-12-18"
+    title: Apa Itu AI Safety Testing? Mengapa Kecerdasan Artifisial Membutuhkan Audit Independen?
+    url: https://news.google.com/rss/articles/CBMixwFBVV95cUxNdlR1amZWMjBwcE5KVWZ4eVVfVWxpMnZ6VVdkRlhrTWN3VFNIZFdYd09zc3ZQVDFsX0E0UF9tV0pvcjJyMlZwdVpERjM3elpxNjlCQ21VLW9lcTlsZ3ozMzY4VnJxaU9FWVQ3aUJUVVdHZkF6LUpnSy1BNEI1ZkxJYXBoX01NSUMzRjQ0T0hBR2NzTV90VzRZT1NMQkJ6ZmFUR09WU19QQThfTnlkZmpXM0VRLUR1cWpfbHczeTFjaFNhY1NhTGFF?oc=5
+    outlet: TIMES Indonesia
+    country: ID
+    language: id
+    source: gn-id-ai-regulation
+    score: 4
+    terms:
+      - kecerdasan artifisial
+      - AI
+    status: new
+  - id: b33fb99282
+    found: "2026-12-21"
+    published: "2026-12-17"
+    title: Palo Alto Networks sets out seven-step AI governance roadmap
+    url: https://news.google.com/rss/articles/CBMimAFBVV95cUxNOGRKbUZGa1l1TWZ2d2RPd0JXanJFWDdIbG9GZ3V6VnJtYS1RY2V6TlZOUWFkdEMtckx6ODJybnhHOGdOT0RSNkg0cHlZUHg0SlMxZ0FlZUpEY1ZfMFJ5WFFTX21pRUpEQldNZURTOTlucmlUM0VOeUM4N1pXX0xGVGIyMGVnRXNJVm0yWFgzY3piTlk2bm9GUg?oc=5
+    outlet: SecurityBrief Asia
+    country: SG
+    language: en
+    source: gn-sg-ai
+    score: 4
+    terms:
+      - AI
+      - governance
+      - roadmap
+    status: new
+  - id: ef871be5b0
+    found: "2026-12-21"
+    published: "2026-12-02"
+    title: "BUSINESS HEADLINES (Thursday, December 3, 2026) Subscribe to the paper: https://philstarsubscribe.com/ GCash remittance fee waived until December 31, 2026 http://tiny.cc/kole101 ADB joins US, Japan in funding talks for LEC http://tiny.cc/fole101 World Bank cuts growth outlook for Philippines until 2028 http://tiny.cc/gole101 Bank lending to MSMEs hits record P591 billion http://tiny.cc/hole101 Stocks slip anew on economic growth concerns http://tiny.cc/iole101 ASEAN banks push common AI governance http://tiny.cc/jole101 Apex Mining unit sells West Philippine Sea gas stake for P400 million http://tiny.cc/lole101 NGCP now allowed to deploy batteries, but only as ‘reserve of last resort’ http://tiny.cc/mole101 FedEx study: 85% of Philippines SMEs expect stronger holiday sales http://tiny.cc/oole101 Contract for Subic airport upgrade awarded by yearend - PPP Center http://tiny.cc/pole101 BIR grants P508 million tax relief under abatement program http://tiny.cc/qole101 Del Monte"
+    url: https://news.google.com/rss/articles/CBMi3AFBVV95cUxPR1B0cTM4Z3I1OU1oNkFDQXNkYWZlOG1lVUJHbTIwZHZfeno3V0hEdjBaempMcmYzTDBmUUhhdV9COTNfSmdnT0tTb2NtenNYNVdIMzNNWHA0bFBPUUJoakhtN3FlUkZNNG9aMWVZNWZNMGN5T1ZBYjAwdnBvSlE3Q1VEUG52UFM2YWRMOUlNLUk0eWxnd2dxdUp4U0VNX3VaRjhPVmlWZHBjbUtBTWVPVUZ5VmJRMm84NW9pS3hEVTlEWGtMNWZzX0JwekRyTE1wRUlobkI3NExHcFE5?oc=5
+    outlet: Facebook
+    country: PH
+    language: en
+    source: gn-ph-ai
+    score: 4
+    terms:
+      - AI
+      - governance
+      - ASEAN
+    status: new
   - id: 00845bf48b
     found: "2026-12-17"
     published: "2026-12-11"
