@@ -1,7 +1,39 @@
 # Written by npm run scan. Leads are unreviewed: they are not entries and not verified.
 # To review one, set status to reviewed, promoted or dismissed. Promote by writing an entry.
-updated: "2026-12-21T02:01:28Z"
+updated: "2026-12-24T03:14:41Z"
 leads:
+  - id: 348893b400
+    found: "2026-12-24"
+    published: "2026-12-03"
+    title: The Philippines Adopts an AI Governance Framework
+    url: https://news.google.com/rss/articles/CBMif0FVX3lxTE9JMVgyaWZBSktxeGpMa2JweXhMbUJFVVZxOXFQY0MzbXRGY3FoaU1TNmV0dWhoenoxVllsMHFiNnU5Y2VmSGVfRURoRWphVGY1S3hvYzFUT0ZzVERuamk4VFo3X0ZYbTNqN2pFOGZSejdGYWs0NzVYRkg2LWl3bjA?oc=5
+    outlet: US-ASEAN Business Council
+    country: PH
+    language: en
+    source: gn-en-indonesia-ai
+    score: 5
+    terms:
+      - AI
+      - governance
+      - framework
+      - ASEAN
+    status: new
+  - id: 6f0b1217fe
+    found: "2026-12-24"
+    published: "2026-12-24"
+    title: Wakil Ketua Komisi I DPR Nilai UU ITE dan UU PDP Belum Cukup Atur Teknologi AI
+    url: https://news.google.com/rss/articles/CBMivwFBVV95cUxPQWd3T253eWs5dnhCMEtOeGVtaXVycHBEVFdKMEJLbU9pT3hYV1hhSGRXaFMtaExsRnoyY3lFc2dJdmVWWHhFVjhLSjZJVWdCOGFILW1iRWZIVkt2MGtPLTJLWkZJQXZaNW1FQjlMcWE5MHc5VUlMUFFWbHd1anQxVGs2aC1YQlBYNkFQTnFibEtyaTJ0bFJuNWN2QlludnZLdHZIMVJyWndOaWJkclptOW9YcUtTQXBiVGNlemt0bw?oc=5
+    outlet: Tribunnews.com
+    country: ID
+    language: id
+    source: gn-id-pdp
+    score: 4
+    terms:
+      - AI
+      - DPR
+      - UU PDP
+    instrument: uu-pdp-27-2022
+    status: new
   - id: 2745c8912d
     found: "2026-12-21"
     published: "2026-11-24"
