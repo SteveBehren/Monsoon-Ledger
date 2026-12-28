@@ -1,7 +1,65 @@
 # Written by npm run scan. Leads are unreviewed: they are not entries and not verified.
 # To review one, set status to reviewed, promoted or dismissed. Promote by writing an entry.
-updated: "2026-12-24T03:14:41Z"
+updated: "2026-12-28T02:51:34Z"
 leads:
+  - id: 0049326c87
+    found: "2026-12-28"
+    published: "2026-12-10"
+    title: Artificial Intelligence Boleh Membantu Komunikasi Bisnis, tetapi Etika Tidak Bisa Diotomatisasi - kumparan.com
+    url: https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYzVmQXJPelFkVkZxa05jam9KUHlLX0NfN3RhWjJsczRoYThrUk9NMDJ2d0lGOFNnbkpwYmdhZ05NUS15MV9mazY5eU03cUtvVUoyRl9XY0V2THdQZGxoWEQza2dQcUFPOERZNERULUhGNzNHZ3l6N05CQVRXLWVCaEdVYlNCakpoMjQ5YzM4QjVtMUZEVFdsenMwTmlXdDlDTVl5LVhSVnBLSmRyX3NTUk5INUpkdkpBc0dMZXJKVnN5Wm5LWVBaWjJKU1FrdnNTcFMw0gHbAUFVX3lxTE5LTFBYaXNsbFg2YmtKRm1NMHRQT1hxeDZYc0Q4NzdrXzQ1akNQejNqaXdRbVpDNzlZR19UNG9RblhxZXd6Q01EeU9WQ0d6cXhTVENWMEpmZFBCSWcxeWtLSUlvVVZWckVCTHZIWWNkdDFyWFk1ODRnN3djMXhqeWE5RmVEaXJVTjN4emllcjljODNTLTJJQnpzYUhpSWVPR0R3OF8yVWE0OW82Rl9ma1FCOFFvNnk2WkNMMldTWklQYWRSY29EM3hrdFhua0J1SklsWVpNcjNOOWFzdw?oc=5
+    outlet: Kumparan.com
+    country: ID
+    language: id
+    source: gn-id-ai-regulation
+    score: 5
+    terms:
+      - artificial intelligence
+      - etika
+    status: new
+  - id: c915a3ef7b
+    found: "2026-12-28"
+    published: "2026-12-18"
+    title: "Menkomdigi: Diplomasi di G20 membuka peluang penguatan ekosistem AI RI"
+    url: https://news.google.com/rss/articles/CBMiswFBVV95cUxQdVZPcDdSRlJ4WVBNZV95YmtUUmVHOGxtS2lUODFuNHNoaU93cGdMU2Mwelhyck13ZmwyN0ZnYTFMVDdvdHpkVjFRcmNlSmlmVmxwamNUVEEtNHg2VlA3SklvZjZxTzR5Y0FDTFhYRTY3UFhxdG9PWDZxeHAxdWhNOXVQc2Q0VUdLcDM5MUlJNC05QXItd0l1bkdZSENvclNxbTFlall2cnM1aTA4UkRlekMzVdIBuAFBVV95cUxQbE1sblBGcGk4R1pyTmxqOWFnTUQzdEl3V0Y4bnNKN2dHV2NMMUFleVR5MlYtYVFOTjI3clc5cmVVWmcxM0VWSnBfZ3RzWXVsajZlT1pPUDVBakZCTGF1bjlOSjdFUkdjaFd4Z01qZ3pUWURNd2ZwUTlLdFVEcjdpMGdqaGxzT1p2YlJnZkx3TW1HZXhrcVBGTTNFTkJoQ19VSTVHdC1YVWprel9ZNjFENk84S1p3SWp6?oc=5
+    outlet: ANTARA News Kalsel
+    country: ID
+    language: id
+    source: gn-id-ai-regulation
+    score: 5
+    terms:
+      - AI
+      - komdigi
+      - menkomdigi
+    status: new
+  - id: f5f90f56b7
+    found: "2026-12-28"
+    published: "2026-12-26"
+    title: Regulasi AI 2026 Menguat, Indonesia Siapkan Aturan Etika dan Keamanan
+    url: https://news.google.com/rss/articles/CBMinAFBVV95cUxQbWg1WUpqWmJlaWNmWjdpb1ZLTDV1aDVpeEkzRVpsSjFtRW1GLUwtdzlfdzBodVpkemVmbXBGanlQWmZLVklETnVXaHNZYWhNQURxb1R3OUI1Sm9TandWdUNpdGYyN3RFRmtzX0lWWXJEYk1kd01USVIxbG40bWdzaWZubFdEbHNCblZwQldQOEUxT3JkR0JuWW1DREXSAaIBQVVfeXFMUDlBTDFwUXlXN3NBeUN6N0xYTkdmaWhjVU9KUWMzMGphTkNiTDRmcHpoQm5TZl83ckdjVzZEN2swbnBESUMyLWZja0duZEh0dk4tZDg5bnBleGl2Y25tRjJKZG1yZ0Y4Zi02OEhsMWQyV3laUkI2eG5WbEd6U2NxbXJRX0pJT0JGNEpzZ3hvMW1jRWpMR1NoOVR4WE9JcWZyaGd3?oc=5
+    outlet: artik.id
+    country: ID
+    language: id
+    source: gn-id-ai-regulation
+    score: 5
+    terms:
+      - AI
+      - regulasi
+      - etika
+    status: new
+  - id: 3357d3e4b7
+    found: "2026-12-28"
+    published: "2026-12-22"
+    title: "Komisi I DPR: Indonesia Harus Segera Punya UU Kecerdasan Buatan"
+    url: https://news.google.com/rss/articles/CBMixAFBVV95cUxPYVNSRzg2YWYzYUllLWh6SDEyRzc3cW9OQjAxQUxCNHNURXlnN19VM1VUaUd2NUR2N3kweGxUQ2VMaDdkaWFYYW9TbXpRaG1XamlCMGc4WndrYlYxTURGOFVxMVlqYVYwaUNnNXVCS0x0dEZTbFRsUGNhekc5RDVWckdsRC1YcWlEZXdtbmtFSDNmR0hPczlEeGNwZWJ2Y3lkSWpyZmUtMFZENnVSTnNEbUNRSUNON19HdU00ckVKV2FUSFVX0gHKAUFVX3lxTE1adjZmajM3bGFHd1BrNVp4RzhqOW5GMEppQ0lEVjlhUGtNYnFwSndZMU5rSnpvRHhUdzZWSGc3cnlQeGo3eW5UWmRuZVNDeTlLRWdWVWpZQ2hMdHF1SXhZMkFubnd0SWVCU3dieFJCVHozNnJHMFVuNDlFUjdua2Rwc1gzeTdWTzQ1cXY4VDMzamN5S0xkOHN4cUV1SFFSTFp0T2Q5YkdMT3lfS01waEVoMHFnelRkZVcyellrc2JBQXhtVkFfcG54NVE?oc=5
+    outlet: CNN Indonesia
+    country: ID
+    language: id
+    source: gn-id-ai-regulation
+    score: 4
+    terms:
+      - kecerdasan buatan
+      - DPR
+    status: new
   - id: 348893b400
     found: "2026-12-24"
     published: "2026-12-03"
