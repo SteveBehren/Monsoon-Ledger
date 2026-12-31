@@ -1,7 +1,112 @@
 # Written by npm run scan. Leads are unreviewed: they are not entries and not verified.
 # To review one, set status to reviewed, promoted or dismissed. Promote by writing an entry.
-updated: "2026-12-28T02:51:34Z"
+updated: "2026-12-31T03:42:00Z"
 leads:
+  - id: 75e818aed8
+    found: "2026-12-31"
+    published: "2026-12-29"
+    title: "Perpres AI Belum Terbit: 10 Sektor dan 10 Prinsip Etika"
+    url: https://news.google.com/rss/articles/CBMiswFBVV95cUxQTlRCUkxnNE5TZFRDdTJVX01wWms3RnJGS2c3Vk9qcHRPOC15UDZoWXJ6MTR3al9PdmdvcHV4ckpGYzFIVm9QNWl4RkZMWDVVYTgzTXVTQkJRWDY4WGdiNDdwQUR3WUdSN0FYWmtXV0pPWWExS2s4M0JJUmpvUjRmeFFSMkJPUkdSX1AzeTI4SHE5eHpRa3VVay1LcXBPWXlDTlc0T3BVSDFETE1IaVFQWnB3OA?oc=5
+    outlet: www.b2btechasia.com
+    country: ID
+    language: id
+    source: gn-id-perpres-ai
+    score: 5
+    terms:
+      - AI
+      - perpres
+      - etika
+    status: new
+  - id: a7dfd9a9c7
+    found: "2026-12-31"
+    published: "2026-12-30"
+    title: Membaca Fatwa MKEK, Etika Kecerdasan Artifisial
+    url: https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ2RjWURhY0NDcVRrSTlNVEtxWWw0V213VEg4OERpSE1sM3dJMW85UndvOVRreGZIMWlzUTRXOHN5SmxtdnIzYk4tVWRzbzQwZWEtMnBTMDRSRmJnSE8xLXl0TVFJVUhfUzdlb3pnOWwzc3ZWSkQ1Y0t2TkFlVmExMXlzTUtaR2xzd1ppbjliRQ?oc=5
+    outlet: acehnews.id
+    country: ID
+    language: id
+    source: gn-id-ai-regulation
+    score: 5
+    terms:
+      - kecerdasan artifisial
+      - etika
+    instrument: draft-perpres-ai-ethics
+    status: new
+  - id: ae3de4ff5d
+    found: "2026-12-31"
+    published: "2026-12-28"
+    title: AI governance in ASEAN and law enforcement in Vietnam.
+    url: https://news.google.com/rss/articles/CBMijAFBVV95cUxNN2d3ZFluZ2VGeG5sbmdPVFV5ZzZZZ1J5YktfX0RZOEF5Z1FIVTdDU0ZicEcySE1SVjRGVHBlM2FTc1c1M1ZiajUyalFiYnZmeUxnS0d3STRkdW5wOFFhY24tZjhsZkxZb2hmbU4xRU92QUQ0eG9ya0dVdXAzUHpUU2hTa1dDdUlxU2tkMQ?oc=5
+    outlet: Vietnam.vn
+    country: ASEAN
+    language: en
+    source: gn-asean-ai
+    score: 5
+    terms:
+      - AI
+      - law
+      - governance
+      - ASEAN
+    status: new
+  - id: 1ffa220b0f
+    found: "2026-12-31"
+    published: "2026-12-11"
+    title: Bill Gates says more cyberattacks to come if lawmakers don't pass more AI regulation
+    url: https://news.google.com/rss/articles/CBMixgFBVV95cUxONnB4MldYSzUteDdOdzZfQVBaUVNCSkZyUlJpVmkzb25mbUhWOEdKNW1NUnU5RDcxSXUtV2hXRjZ4STdRcFdOTzRhWlJvalI0SkZFd3lkc2gtekMzSDhBYURoX0dkVWxGN3R4OF9CeDZuRnBrUlQxTTBmZ3BqcG16VjI5Wk1tUTUxNzEwNVNNbTJZQTdGMXJraF8zei1uYWc3VTVVOHZNQWsxTnhVSzZscDI1cHpvLWRiUXd0N2hpbThDSjd6cVE?oc=5
+    outlet: NBC News
+    country: SG
+    language: en
+    source: gn-sg-ai
+    score: 4
+    terms:
+      - AI
+      - regulation
+      - bill
+    status: new
+  - id: 93d2f7c64b
+    found: "2026-12-31"
+    published: "2026-12-28"
+    title: China Reviews First Draft Law on Artificial Intelligence
+    url: https://news.google.com/rss/articles/CBMikwFBVV95cUxOU0lETW1uaHZkWEcwTVdIMVZDb2RjQWVodjJXU1NzTDVVQXRuU1Uybm9NZXBoby0wc0lSUnI3Q2thZU1jMnhsTTRXbUNPSDhMd0wydU5CZmpaUndKUUR1Mk1VeTVMRWRQQWNQUFM2QTZnVXpPVlZBa0FCRHVadjlINWEwalVadHMydHIzUzVhYjA0MGM?oc=5
+    outlet: Tempo.co English
+    country: ID
+    language: en
+    source: gn-en-indonesia-ai
+    score: 4
+    terms:
+      - artificial intelligence
+      - law
+    status: new
+  - id: b98fbc80fc
+    found: "2026-12-31"
+    published: "2026-12-29"
+    title: Why Singapore should build AI governance capabilities across Asean
+    url: https://news.google.com/rss/articles/CBMitwFBVV95cUxQRjlPb3E1OXJtd3RkdERocWN6ZEQxeUdYWmJNRU9BWVI4UzBvUUhEX3Byd2dldUpaUVdRYzJaQWpYek5ySDBiTVJHZENQUGZMeTVyQUo0Sy1qMVAtMlBod3RLNUVROFU4cVdobU1OUS1veHJhZzhNZDZjY1pnSUZzeDV0N3R5c2Z6MVVBR2dyMkpNTEt0dmdkYV9ET2NXU2ZQSDM5LXJQblRSMXVaMmpIYVJyOVhvcUk?oc=5
+    outlet: The Business Times
+    country: ASEAN
+    language: en
+    source: gn-asean-ai
+    score: 4
+    terms:
+      - AI
+      - governance
+      - ASEAN
+    status: new
+  - id: d2b9075a01
+    found: "2026-12-31"
+    published: "2026-12-28"
+    title: "From algorithms to ethics: China drafts comprehensive AI law"
+    url: https://news.google.com/rss/articles/CBMikgFBVV95cUxNNHoyMnBJR09TYUl4ejBXb2Npb0JZRjZHd0hCVmZ2Nm5SVFVFYkJvcllyRExJTkRDdUF6TGhOczNXb2o3c3g0cGE3dHk1aGQ3RDZadWFlMm9oWW9oM05WM0c0RE5TZjJrWWxqZlRMTVVGR0pfVS1PTmRYazEwUm1vemZKZnlydGNXc1gtWHN0eVd3UQ?oc=5
+    outlet: TV BRICS
+    country: MY
+    language: en
+    source: gn-my-ai
+    score: 4
+    terms:
+      - AI
+      - law
+      - ethics
+    status: new
   - id: 0049326c87
     found: "2026-12-28"
     published: "2026-12-10"
